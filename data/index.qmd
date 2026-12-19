@@ -1,0 +1,5 @@
+---
+title: Datos abiertos
+---
+
+Los conjuntos de datos incluirán fuentes, diccionarios de variables, versiones y condiciones de reutilización.
