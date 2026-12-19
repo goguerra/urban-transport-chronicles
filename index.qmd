@@ -3,6 +3,10 @@ title: The Urban Transport Chronicles
 toc: false
 ---
 
+::: {.utc-brand}
+![The Urban Transport Chronicles](assets/utc-logo.svg)
+:::
+
 ::: {.utc-hero}
 ::: {.utc-kicker}
 Bogotá, Colombia · Est. 2011
