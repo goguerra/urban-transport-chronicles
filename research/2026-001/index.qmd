@@ -1,13 +1,29 @@
 ---
-title: ¿Está resurgiendo el ferrocarril en Colombia?
+title: "Más toneladas, menos diversidad"
+subtitle: "La transformación de la carga ferroviaria en Colombia, 1951–2025"
 author: Gonzalo Guerra Penagos
 draft: true
 ---
 
-## Pregunta
+## ¿Qué tipo de recuperación ferroviaria?
 
-¿Existe evidencia de recuperación y diversificación de la carga ferroviaria colombiana frente a su trayectoria histórica?
+El volumen de carga no es por sí solo una medida de diversificación del modo férreo. Los registros disponibles muestran que la carga ferroviaria colombiana pasó de una composición con mayor peso de mercancías distintas del carbón a otra con alta concentración carbonera. Sin embargo, las fuentes históricas cambian de cobertura: esta es una lectura descriptiva de cortes observados, no una serie nacional homogénea.
+
+## El crecimiento reciente se concentra en una categoría
+
+En la comparación 2024–2025 del tablero de la ANI, seleccionando los años calendario y todos los corredores reportados, la carga total disminuyó 11,5 % y la carga distinta de carbón aumentó 203,1 %. El avance se concentra en la categoría de producto denominada «Mineral»; las demás categorías, en conjunto y por diferencia, disminuyeron 49,7 %. El carbón representó 97,0 % del total registrado en 2025, frente a 99,1 % en 2024. «Mineral» pasó de 72,8 % a 95,5 % de la carga no carbonera.
+
+Estas cifras no prueban una diversificación amplia respecto de la estructura productiva, ni implican una recuperación del volumen total nacional en 2025. La denominación «Mineral» no identifica una especie mineralógica.
+
+## Método y límites
+
+- La fuente para 2024–2025 es una captura archivada en 2026 del [tablero de estadísticas del modo férreo de la ANI](https://www.ani.gov.co/proyectos-ani-modo-ferreo), con corte del 1 de enero al 31 de diciembre de 2025 y comparación con el periodo anterior. Los totales de ese tablero no se equiparan a los de otras fuentes.
+- No carbón = total publicado − carbón; resto = no carbón − «Mineral». El saldo de filas no visibles se incluye por diferencia; las celdas vacías no se convierten en ceros.
+- 39 registros anuales históricos entre 1951 y 2025; faltan 36 años y no se interpolan. 1951 incluye carbón y coque; desde 2014 la serie ministerial excluye Cerrejón. Para 2020–2025 los indicadores por corredor de Supertransporte no identifican productos.
+- Conservar separadas las series por producto y por corredor y no sumar tramos sin verificar la posible duplicación de movimientos.
+
+La procedencia y las limitaciones se documentan en `QAQC.md`. El script `reproduce.py` genera las figuras y la auditoría aritmética sin conexión. Consultar `README.md` para ejecutarlo. Los datos de entrada y la figura de revisión no se redistribuyen mientras se documenta la licencia pertinente.
 
 ## Estado
 
-Borrador metodológico. Resultados pendientes de reconciliación y aprobación. No publicar como cierre anual los subtotales provisionales de 2025.
+Borrador metodológico y editorial 0.2.0. La transcripción de los totales del tablero ANI y la reproducción del gráfico fueron verificadas con los archivos archivados. Pendientes: consulta primaria histórica completa, conciliación interfuentes, licencia de los insumos y revisión del autor. No publicar como cierre anual nacional los subtotales de 2025.
