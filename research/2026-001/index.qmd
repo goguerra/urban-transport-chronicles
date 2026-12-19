@@ -2,28 +2,53 @@
 title: "Más toneladas, menos diversidad"
 subtitle: "La transformación de la carga ferroviaria en Colombia, 1951–2025"
 author: Gonzalo Guerra Penagos
-draft: true
+date: 2026-12-19
+description: "Una mirada histórica a la concentración carbonera y a la composición del crecimiento reciente de la carga ferroviaria."
+draft: false
 ---
 
-## ¿Qué tipo de recuperación ferroviaria?
+En la discusión sobre la recuperación ferroviaria de Colombia conviene diferenciar **cuánta carga viaja en tren y qué mercancías se transportan**. La segunda pregunta cambia la lectura de la primera.
 
-El volumen de carga no es por sí solo una medida de diversificación del modo férreo. Los registros disponibles muestran que la carga ferroviaria colombiana pasó de una composición con mayor peso de mercancías distintas del carbón a otra con alta concentración carbonera. Sin embargo, las fuentes históricas cambian de cobertura: esta es una lectura descriptiva de cortes observados, no una serie nacional homogénea.
+## De una red para múltiples mercancías a una carga concentrada
+
+En 1951 el boletín de estadística registraba 4,44 millones de toneladas de carga ferroviaria; el carbón mineral y coque representaban 11,4 %. En el anuario de transporte de 1994, el carbón ya representaba el 94,1 % de las toneladas ferroviarias reportadas. En el tablero de la ANI para 2025 representó el 97,0 %.
+
+Estos cortes no tienen una cobertura estadística idéntica. No constituyen una serie nacional homogénea, pero sí ilustran la concentración carbonera en los registros publicados.
+
+![Tres paneles: participación de carbón frente a otras mercancías en cortes históricos, toneladas no carboneras observadas y comparación de la categoría Mineral frente al resto en 2024 y 2025.](assets/utc_2026_001.svg){fig-alt="El carbón pasó del 11,4 % en el registro de 1951 al 97,0 % en el tablero ANI para 2025. La carga no carbonera ANI subió 203 % y el resto excluyendo Mineral cayó cerca de 50 %." width="100%"}
 
 ## El crecimiento reciente se concentra en una categoría
 
-En la comparación 2024–2025 del tablero de la ANI, seleccionando los años calendario y todos los corredores reportados, la carga total disminuyó 11,5 % y la carga distinta de carbón aumentó 203,1 %. El avance se concentra en la categoría de producto denominada «Mineral»; las demás categorías, en conjunto y por diferencia, disminuyeron 49,7 %. El carbón representó 97,0 % del total registrado en 2025, frente a 99,1 % en 2024. «Mineral» pasó de 72,8 % a 95,5 % de la carga no carbonera.
+La comparación de los años calendario 2024 y 2025, tal como figuraban en la captura archivada del tablero de la ANI, muestra resultados contrastantes:
 
-Estas cifras no prueban una diversificación amplia respecto de la estructura productiva, ni implican una recuperación del volumen total nacional en 2025. La denominación «Mineral» no identifica una especie mineralógica.
+| Indicador (toneladas) | 2024 | 2025 | Cambio |
+|:---|---:|---:|---:|
+| Total registrado | 32.428.370,2 | 28.700.117,2 | −11,5 % |
+| Carbón | 32.145.187,7 | 27.841.778,8 | −13,4 % |
+| Carga distinta del carbón | 283.182,5 | 858.338,4 | +203,1 % |
+| Categoría «Mineral» | 206.265,3 | 819.658,9 | +297,4 % |
+| Resto sin carbón ni «Mineral» | 76.917,2 | 38.679,5 | −49,7 % |
 
-## Método y límites
+La categoría «Mineral» pasó del 72,8 % al 95,5 % de la carga no carbonera. Por tanto, el incremento de ese agregado **no demuestra por sí solo una diversificación amplia de las mercancías transportadas**. Tampoco implica que el volumen total haya crecido en 2025: en esta fuente ocurrió lo contrario.
 
-- La fuente para 2024–2025 es una captura archivada en 2026 del [tablero de estadísticas del modo férreo de la ANI](https://www.ani.gov.co/proyectos-ani-modo-ferreo), con corte del 1 de enero al 31 de diciembre de 2025 y comparación con el periodo anterior. Los totales de ese tablero no se equiparan a los de otras fuentes.
-- No carbón = total publicado − carbón; resto = no carbón − «Mineral». El saldo de filas no visibles se incluye por diferencia; las celdas vacías no se convierten en ceros.
-- 39 registros anuales históricos entre 1951 y 2025; faltan 36 años y no se interpolan. 1951 incluye carbón y coque; desde 2014 la serie ministerial excluye Cerrejón. Para 2020–2025 los indicadores por corredor de Supertransporte no identifican productos.
-- Conservar separadas las series por producto y por corredor y no sumar tramos sin verificar la posible duplicación de movimientos.
+Para evaluar una recuperación más amplia será necesario medir productos, usuarios de la red, corredores y cadenas logísticas, separando el aumento de volumen de la diversificación.
 
-La procedencia y las limitaciones se documentan en `QAQC.md`. El script `reproduce.py` genera las figuras y la auditoría aritmética sin conexión. Consultar `README.md` para ejecutarlo. Los datos de entrada y la figura de revisión no se redistribuyen mientras se documenta la licencia pertinente.
+## Notas metodológicas
 
-## Estado
+- Los registros de 1951–1982 se contrastaron con las páginas originales de DANE. Los de 1984–1986 con una tabla de prensa contemporánea archivada en CINEP, fuente secundaria. Los de 1994–2018 con los anuarios originales del Ministerio de Transporte.
+- En 1994–2018 se usa la categoría de concesiones excluido carbón como indicador de la carga no carbonera reportada, no de toda la carga privada. Existe una ruptura de cobertura desde 2014 coherente con la exclusión de la línea privada del Cerrejón en la serie ministerial posterior. Los totales analíticos de 2016–2018 suman los componentes y difieren en 100 t del redondeo impreso.
+- Los valores de 2000–2002 para carga no carbonera son desconocidos; no se imputan. El CSV contiene 35 observaciones (33 históricas hasta 2018 y dos recientes); 40 años del intervalo no figuran en esta selección.
+- El tablero ANI fue consultado originalmente para el periodo del 1 de enero al 31 de diciembre de 2025, con todos los corredores y el periodo anterior. Se verificó la captura archivada en 2026, no una consulta nueva al tablero. La ANI también publicó aproximadamente 31,8 millones de toneladas para 2024 en una [comunicación institucional](https://www.ani.gov.co/zh/w/13-consorcios-compiten-por-la-adjudicaci%C3%B3n-de-la-interventor%C3%ADa-de-la-app-f%C3%A9rrea-la-dorada-chiriguan%C3%A1); la diferencia frente a 32,4 millones en la captura permanece sin conciliar. No se tratan estas últimas cifras como un total nacional definitivo.
+- «Mineral» reproduce el nombre de una categoría del tablero, no una identificación mineralógica. El resto se calcula por diferencia con el total y contiene el saldo no visible; una celda vacía no es cero.
 
-Borrador metodológico y editorial 0.2.0. La transcripción de los totales del tablero ANI y la reproducción del gráfico fueron verificadas con los archivos archivados. Pendientes: consulta primaria histórica completa, conciliación interfuentes, licencia de los insumos y revisión del autor. No publicar como cierre anual nacional los subtotales de 2025.
+## Datos y código
+
+- [Descargar datos de la figura (CSV)](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2026-001/data/observaciones.csv).
+- [Script reproducible en Python](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2026-001/reproduce_public.py).
+- [Diccionario, fuentes y documentación](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001/data).
+- [Auditoría de calidad, reservas y pendientes](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2026-001/QAQC.md).
+- [Expediente de investigación y versión](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001).
+
+La compilación publicada contiene cifras puntuales, cálculos originales y referencias; no reproduce las bases completas ni las capturas de terceros. El [conjunto abierto de operaciones ferroviarias de Supertransporte](https://www.datos.gov.co/Transporte/Tr-fico-de-pasajeros-y-carga-f-rreo-en-Colombia/7atu-2b28) existe desde 2018, pero su descarga no estuvo disponible en la revisión del 19 de diciembre de 2026. Su conciliación con ANI está pendiente.
+
+**Cita sugerida:** Guerra Penagos, G. (2026). *Más toneladas, menos diversidad*. The Urban Transport Chronicles, UTC-2026-001, versión 1.0.0, 19 de diciembre de 2026. [Repositorio](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001).
