@@ -1,10 +1,10 @@
 ---
-title: The Urban Transport Chronicles
 toc: false
+pagetitle: The Urban Transport Chronicles
 ---
 
 ::: {.utc-brand}
-![The Urban Transport Chronicles](assets/utc-logo.svg)
+![](assets/utc-logo.svg){fig-alt="The Urban Transport Chronicles"}
 :::
 
 ::: {.utc-hero}
