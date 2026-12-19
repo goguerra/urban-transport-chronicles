@@ -1,0 +1,34 @@
+---
+title: "Estándar gráfico UTC"
+subtitle: "Versión 1.0"
+---
+
+## Principios
+
+Priorizar evidencia, legibilidad y reproducibilidad. No usar efectos 3D ni decoración que distorsione los datos. Identificar unidades, período, fuente, autor y fecha de corte. Distinguir observaciones, estimaciones y escenarios.
+
+## Identidad
+
+| Uso | Color |
+|---|---|
+| Principal | #174C49 |
+| Comparación | #B37C38 |
+| Contexto | #82958E |
+| Adicional | #416B91 |
+| Alerta | #A34E49 |
+| Tinta | #202D2B |
+| Papel | #FAF9F5 |
+
+Titulares serif; etiquetas sans serif. No depender exclusivamente del color: usar etiquetas directas, patrones o estilos de línea. Verificar contraste y legibilidad a tamaño final.
+
+## Gráficas
+
+Barras con origen cero; líneas con escala explícita; incertidumbre mediante intervalos identificados. No interpolar faltantes sin documentarlo. Exportar SVG y PNG a 300 dpi. Adjuntar datos y script.
+
+## Cartografía
+
+Indicar unidad espacial, fecha, fuente, CRS y método de clasificación. Usar escala cuando sea pertinente. Diferenciar ausencia de datos de cero. Mantener clases comparables entre escenarios; usar paletas secuenciales para magnitudes y divergentes centradas en cero para cambios. Documentar límites y atribuciones.
+
+## Publicación
+
+Cada figura debe incluir título informativo, unidad, fuente y firma UTC. Revisar derechos de publicación, exactitud y accesibilidad antes de divulgar.
