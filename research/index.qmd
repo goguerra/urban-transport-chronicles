@@ -2,4 +2,10 @@
 title: Investigaciones
 ---
 
-Los estudios se incorporarán tras su revisión metodológica y documental.
+## [Más toneladas, menos diversidad](2026-001/index.qmd)
+
+**Gonzalo Guerra Penagos** · 19 de diciembre de 2026
+
+La transformación de la carga ferroviaria en Colombia, 1951–2025: la concentración carbonera y la composición del incremento reciente de otras mercancías.
+
+[Leer investigación](2026-001/index.qmd) · [Datos y código](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001)
