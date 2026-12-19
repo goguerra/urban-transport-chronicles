@@ -5,3 +5,6 @@
 /data/*.pdf
 /figures/
 /__pycache__/
+
+# Compilación factual de publicación, explícitamente seleccionada:
+!/data/observaciones.csv
