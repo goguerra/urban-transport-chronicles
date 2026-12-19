@@ -1,6 +1,6 @@
 ---
 title: "Estándar gráfico UTC"
-subtitle: "Versión 1.0"
+subtitle: "Versión 2.0"
 ---
 
 ## Principios
@@ -9,17 +9,26 @@ Priorizar evidencia, legibilidad y reproducibilidad. No usar efectos 3D ni decor
 
 ## Identidad
 
+![Logotipo principal](../assets/utc-logo.svg){width=420px}
+
+Inspiración: diseño internacional suizo y señalética de transporte. Identidad tipográfica, sin pictogramas ni serifas.
+
 | Uso | Color |
 |---|---|
-| Principal | #174C49 |
-| Comparación | #B37C38 |
-| Contexto | #82958E |
-| Adicional | #416B91 |
-| Alerta | #A34E49 |
-| Tinta | #202D2B |
+| Negro institucional | #141414 |
 | Papel | #FAF9F5 |
+| Ocre de acento | #C99328 |
+| Gris secundario | #646464 |
+| Serie comparativa (ocre oscuro) | #986815 |
+| Serie adicional (azul) | #416B91 |
+| Serie adicional (verde) | #174C49 |
+| Alerta | #A34E49 |
 
-Titulares serif; etiquetas sans serif. No depender exclusivamente del color: usar etiquetas directas, patrones o estilos de línea. Verificar contraste y legibilidad a tamaño final.
+Inter es la familia preferida para titulares, cuerpo, cifras y etiquetas; alternativas Helvetica, Arial y sans serif. Usar pesos 400, 500, 600 y 700. Alinear a la izquierda, evitar sombras y degradados. El ocre institucional no se usa para texto pequeño sobre papel. No depender exclusivamente del color: usar etiquetas directas, patrones o estilos de línea.
+
+## Logotipo y aplicaciones
+
+Usar el logotipo horizontal sobre fondo claro; la versión inversa sobre fondo negro; el monograma cuadrado para favicon y avatar. Mantener proporciones y espacio libre de al menos una altura de la letra U del descriptor (o 1/8 de la altura total). No estirar, rotar ni añadir efectos. Para marcas de agua usar UTC en negro o blanco con contraste suficiente. En redes, priorizar retícula, título, unidad, fuente y firma. Los SVG conservan texto editable y requieren Inter o una fuente alternativa; no son contornos tipográficos fijos.
 
 ## Gráficas
 
