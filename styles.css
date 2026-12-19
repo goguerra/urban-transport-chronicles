@@ -20,3 +20,12 @@ footer { border-top:1px solid #c7cbc4; }
 
 .navbar-logo { max-height:36px; }
 .utc-brand img { width:min(100%,420px); height:auto; }
+
+:root { --bs-font-sans-serif: Inter, Helvetica, Arial, sans-serif; --bs-body-font-family: var(--bs-font-sans-serif); --bs-body-bg: #FAF9F5; --bs-body-color: #141414; --bs-link-color: #141414; }
+html, body, h1,h2,h3,h4,h5,h6, .navbar, .navbar-brand, .nav-link, .quarto-title, .title, .subtitle, .sidebar, .caption, figcaption, button, input, select { font-family: Inter, Helvetica, Arial, sans-serif !important; }
+#quarto-header, #quarto-header .navbar { border-top: 0 !important; border-bottom: 2px solid #C99328 !important; }
+.navbar .nav-link.active { color:#141414!important; text-decoration:underline; text-decoration-color:#C99328; text-underline-offset:6px; }
+main a { color:#141414!important; }
+.utc-brand { margin: 1.5rem 0; }
+.utc-brand img { display:block; width: min(100%, 420px); }
+.utc-hero { border-top:0; padding-top:0; }
