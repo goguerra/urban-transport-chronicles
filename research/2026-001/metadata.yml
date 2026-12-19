@@ -1,11 +1,14 @@
 id: UTC-2026-001
-title: ¿Está resurgiendo el ferrocarril en Colombia?
+title: "Más toneladas, menos diversidad"
+subtitle: "La transformación de la carga ferroviaria en Colombia, 1951–2025"
 authors:
   - Gonzalo Guerra Penagos
 status: draft
-version: 0.1.0
+version: 0.2.0
 spatial_scope: Colombia
 temporal_scope: 1951–2025
-cutoff_date: null
+cutoff_date: "2025-12-31"
+cutoff_scope: "Selección del tablero ANI 2025; serie histórica de coberturas heterogéneas"
+data_availability: "Insumos recuperados; redistribución pendiente de revisión de derechos"
 licenses: []
 doi: null
