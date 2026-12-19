@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: The Urban Transport Chronicles
+  navbar:
+    left:
+      - index.qmd
+      - research/index.qmd
+      - data/index.qmd
+      - methods/index.qmd
+      - archive/index.qmd
+      - about.qmd
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+lang: es
