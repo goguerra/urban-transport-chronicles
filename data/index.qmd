@@ -2,4 +2,14 @@
 title: Datos abiertos
 ---
 
-Los conjuntos de datos incluirán fuentes, diccionarios de variables, versiones y condiciones de reutilización.
+Los conjuntos de datos se acompañan de fuentes, diccionarios de variables, versiones y condiciones de reutilización.
+
+## Carga ferroviaria de Colombia, 1951–2025
+
+Selección factual de 35 observaciones de distintas fuentes y coberturas. Versión 1.0.0. No es una serie nacional homogénea.
+
+- [CSV (observaciones.csv)](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2026-001/data/observaciones.csv)
+- [Diccionario y fuentes](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001/data)
+- [Código y auditoría](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001)
+- [Condiciones de reutilización](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2026-001/REUSE.md)
+- [Investigación asociada](../research/2026-001/index.qmd)
