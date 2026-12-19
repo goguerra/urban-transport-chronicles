@@ -1,11 +1,36 @@
 ---
 title: The Urban Transport Chronicles
+toc: false
 ---
 
-Investigación independiente en transporte, movilidad y accesibilidad.
+::: {.utc-hero}
+::: {.utc-kicker}
+Bogotá, Colombia · Est. 2011
+:::
 
-**Bogotá, Colombia · Desde 2011**
+## Entender cómo nos movemos.
 
-Este portal reúne investigaciones, datos abiertos y métodos reproducibles.
+Investigación independiente en transporte, movilidad y accesibilidad. Evidencia, datos abiertos y métodos reproducibles.
+:::
 
-[Explorar investigaciones](research/index.qmd) · [Datos abiertos](data/index.qmd) · [Metodologías](methods/index.qmd)
+::: {.utc-grid}
+::: {.utc-panel}
+### [Investigaciones](research/index.qmd)
+
+Análisis de sistemas de transporte y políticas públicas.
+:::
+::: {.utc-panel}
+### [Datos abiertos](data/index.qmd)
+
+Bases de datos, fuentes y metadatos para reutilización.
+:::
+::: {.utc-panel}
+### [Metodologías](methods/index.qmd)
+
+Código, supuestos y procedimientos reproducibles.
+:::
+:::
+
+## Desde 2011
+
+[Consulta el archivo histórico](archive/index.qmd) de The Urban Transport Chronicles.
