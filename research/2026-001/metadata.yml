@@ -3,12 +3,14 @@ title: "Más toneladas, menos diversidad"
 subtitle: "La transformación de la carga ferroviaria en Colombia, 1951–2025"
 authors:
   - Gonzalo Guerra Penagos
-status: draft
-version: 0.2.0
+status: published
+version: 1.0.0
+publication_date: "2026-12-19"
 spatial_scope: Colombia
 temporal_scope: 1951–2025
+observations: 35
 cutoff_date: "2025-12-31"
 cutoff_scope: "Selección del tablero ANI 2025; serie histórica de coberturas heterogéneas"
-data_availability: "Insumos recuperados; redistribución pendiente de revisión de derechos"
-licenses: []
+data_availability: "Compilación factual publicada; archivos fuente completos no redistribuidos; concatenación nacional no conciliada"
+reuse: "Ver REUSE.md; condiciones de las fuentes de terceros se mantienen"
 doi: null
