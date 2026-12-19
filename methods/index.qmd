@@ -1,0 +1,5 @@
+---
+title: Metodologías
+---
+
+Cada investigación documentará sus métodos, scripts, dependencias y controles de calidad.
