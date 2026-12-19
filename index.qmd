@@ -35,6 +35,12 @@ Código, supuestos y procedimientos reproducibles.
 :::
 :::
 
+## Última investigación
+
+### [Más toneladas, menos diversidad](research/2026-001/index.qmd)
+
+La transformación de la carga ferroviaria colombiana, 1951–2025. Gráfica, datos y código reproducible.
+
 ## Desde 2011
 
 [Consulta el archivo histórico](archive/index.qmd) de The Urban Transport Chronicles.
