@@ -4,13 +4,27 @@ project:
 website:
   title: The Urban Transport Chronicles
   navbar:
+    background: "#174C49"
+    foreground: "#FFFFFF"
     left:
-      - index.qmd
-      - research/index.qmd
-      - data/index.qmd
-      - methods/index.qmd
-      - archive/index.qmd
-      - about.qmd
+      - text: Inicio
+        href: index.qmd
+      - text: Investigaciones
+        href: research/index.qmd
+      - text: Datos
+        href: data/index.qmd
+      - text: Métodos
+        href: methods/index.qmd
+      - text: Archivo
+        href: archive/index.qmd
+      - text: Acerca de
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/goguerra/urban-transport-chronicles
+  page-footer:
+    left: "The Urban Transport Chronicles · Est. 2011"
+    right: "Bogotá, Colombia"
 format:
   html:
     theme: cosmo
