@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Si utiliza este repositorio, cite la investigación específica, su versión y las fuentes indicadas.
+title: The Urban Transport Chronicles
+authors:
+  - given-names: Gonzalo
+    family-names: Guerra Penagos
+url: https://goguerra.github.io/urban-transport-chronicles/
+repository-code: https://github.com/goguerra/urban-transport-chronicles

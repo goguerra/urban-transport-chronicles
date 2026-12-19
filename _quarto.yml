@@ -4,8 +4,10 @@ project:
   render:
     - "**/*.qmd"
     - "!templates/**"
+    - "!data/_catalog.qmd"
 website:
   title: The Urban Transport Chronicles
+  draft-mode: gone
   favicon: assets/utc-favicon.svg
   navbar:
     background: "#FAF9F5"

@@ -2,11 +2,11 @@
 title: Metodologías
 ---
 
-Cada investigación documentará sus métodos, scripts, dependencias y controles de calidad.
+Cada investigación documenta sus métodos, datos, dependencias y controles de calidad.
 
 ## Estándares UTC
 
-- [Manual de identidad gráfica v2.0](visual-standards.qmd)
-- [Plantillas Python y R](https://github.com/goguerra/urban-transport-chronicles/tree/main/scripts)
-
-- [Protocolo de investigación reproducible v1.0](research-protocol.qmd)
+- [Estándar editorial](editorial-standard.qmd): voz, estructura, evidencia y distribución.
+- [Protocolo de investigación reproducible v2.0](research-protocol.qmd): desde una pregunta hasta la publicación y sus controles.
+- [Manual de identidad gráfica v2.0](visual-standards.qmd): tipografía, color, gráficos y cartografía.
+- [Plantillas y scripts](https://github.com/goguerra/urban-transport-chronicles/tree/main/scripts): creación y validación automatizadas, Python y R para visualización.

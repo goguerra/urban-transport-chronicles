@@ -1,12 +1,14 @@
 id: null
-title: null
-authors: []
+title: "Título provisional"
+authors:
+  - Gonzalo Guerra Penagos
 status: draft
 version: 0.1.0
 spatial_scope: null
 temporal_scope: null
 cutoff_date: null
-sources: []
-licenses: []
-reproduction_command: null
+publication_date: null
+observations: null
+data_availability: null
+reuse: "Ver REUSE.md"
 doi: null

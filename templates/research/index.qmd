@@ -1,14 +1,24 @@
 ---
-title: Título provisional
+title: "Título provisional"
+author: "Gonzalo Guerra Penagos"
+description: ""
 draft: true
 ---
 
-## Pregunta
+<!-- Apertura: pregunta + hallazgo principal cuando haya evidencia. -->
 
-## Datos y métodos
+## Hallazgo principal
 
-## Resultados
+<!-- Introducir la comparación y la evidencia; una figura si es pertinente. -->
 
-## Limitaciones
+## Qué significa
 
-## Referencias
+<!-- Interpretación, no afirmaciones causales sin fundamento. -->
+
+## Notas metodológicas
+
+<!-- Alcance, unidades, fuentes, escenarios, incertidumbre, limitaciones. -->
+
+## Datos y código
+
+<!-- Enlaces públicos, diccionario, QAQC, reproducción y cita sugerida. -->

@@ -1,6 +1,15 @@
 ---
 toc: false
 pagetitle: The Urban Transport Chronicles
+listing:
+  id: latest-research
+  contents: "research/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, date]
+  max-items: 1
+  sort-ui: false
+  filter-ui: false
 ---
 
 ::: {.utc-brand}
@@ -37,9 +46,8 @@ Código, supuestos y procedimientos reproducibles.
 
 ## Última investigación
 
-### [Más toneladas, menos diversidad](research/2026-001/index.qmd)
-
-La transformación de la carga ferroviaria colombiana, 1951–2025. Gráfica, datos y código reproducible.
+::: {#latest-research}
+:::
 
 ## Desde 2011
 

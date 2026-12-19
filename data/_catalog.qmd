@@ -1,0 +1,14 @@
+<!-- Generado por scripts/build_catalog.py. No editar a mano. -->
+
+## Más toneladas, menos diversidad
+
+**UTC-2026-001 · v1.0.0** — Colombia, 1951–2025.
+
+Compilación factual publicada; archivos fuente completos no redistribuidos; concatenación nacional no conciliada
+
+- [Descargar observaciones.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2026-001/data/observaciones.csv)
+- [Diccionario y fuentes](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001/data)
+- [Código y auditoría](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2026-001)
+- [Condiciones de reutilización](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2026-001/REUSE.md)
+- [Investigación asociada](../research/2026-001/index.qmd)
+

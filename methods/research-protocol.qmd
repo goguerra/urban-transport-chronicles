@@ -1,31 +1,76 @@
 ---
 title: Protocolo de investigación reproducible
-subtitle: UTC · Versión 1.0
+subtitle: UTC · Versión 2.0
 ---
 
 ## Alcance
 
-Cada estudio debe tener una pregunta verificable, alcance espacial y temporal, autoría, fecha de corte y estado editorial. Separar evidencia observada, estimaciones y escenarios. No publicar información confidencial, personal o de terceros sin autorización.
+Cada estudio tiene una pregunta, identificación UTC-AAAA-NNN, alcance espacial y temporal, autoría, fecha de corte y estado editorial. Separar observaciones, estimaciones y escenarios. El repositorio es público: **un borrador no es privado**. No guardar allí información personal, archivos de terceros sin autorización, contratos, credenciales, datos confidenciales, material profesional restringido ni resultados todavía reservados. Trabajar en un entorno privado hasta revisar los insumos.
 
-## Estructura
+## Expediente
 
-Cada estudio reside en research/AAAA-NNN/ con index.qmd, README.md, metadata.yml, QAQC.md, references.bib, data/, scripts/ y figures/. Documentar dependencias y versiones. Los datos originales son inmutables; registrar fuente, URL, fecha de acceso, licencia, unidades y transformaciones. Si no pueden redistribuirse, proporcionar instrucciones de acceso y no incluir copias.
+Cada estudio reside en `research/AAAA-NNN/` con:
+
+| Archivo o carpeta | Propósito |
+|---|---|
+| `index.qmd` | Artículo, hallazgos y notas metodológicas |
+| `metadata.yml` | Identificación, autoría, estado, versión, cobertura y corte |
+| `data/` | Selección pública reproducible, diccionario, URL y localizador de fuentes |
+| `README.md` | Comando exacto, entorno, dependencias, resultados y alcance |
+| `QAQC.md` | Evidencia de controles, incertidumbres, discrepancias y decisiones |
+| `REUSE.md` | Condiciones de reutilización por componente |
+| `references.bib` | Referencias bibliográficas verificadas |
+| `CITATION.cff` | Identificación citable legible por máquina |
+| `CHANGELOG.md` | Revisiones de resultados, métodos, correcciones y fechas |
+| `publication.yml` | Manifiesto de liberación con controles y huellas SHA-256 |
+| `assets/` | Figuras y resultados de referencia publicados |
+| Script y dependencias | Reproducción documentada de las salidas |
+
+Los datos originales no se alteran: conservarlos y registrar procedencia, fecha de consulta, cobertura, licencia, unidades, denominadores, transformaciones y exclusiones. Cuando no sean redistribuibles, publicar una selección o resultados derivados permitidos y describir cómo obtener los originales. No denominar «datos completos» a una selección.
 
 ## Puertas de control
 
-1. Definir pregunta, alcance y fuentes.
-2. Verificar procedencia, permisos, cobertura y diccionario de datos.
-3. Validar duplicados, faltantes, unidades, agregaciones y reconciliación con totales oficiales.
-4. Ejecutar el análisis desde un entorno limpio; registrar dependencias, comandos y resultados.
-5. Revisar cifras, gráficos, mapas, citas, accesibilidad y limitaciones.
-6. Aprobar editorialmente; publicar versión identificada y registrar cambios.
+| Control | Evidencia obligatoria |
+|---|---|
+| Procedencia | Fuentes verificadas, fecha, localización, universo, diccionario |
+| Reutilización | Permisos por componente, comprobación de información restringida |
+| Calidad | Duplicados, faltantes, consistencia, unidades, denominadores, reconciliación, cambios de cobertura y sensibilidad pertinente |
+| Reproducción | Ejecución documentada con dependencias fijadas y resultados comprobables |
+| Visual | Cifras, unidades, fuentes, escalas, contraste, revisión móvil y accesibilidad |
+| Editorial | Interpretación sustentada, reservas, citación y autorización de publicación |
 
-No publicar resultados como definitivos hasta superar todos los controles. Los borradores se mantienen fuera de la compilación pública.
+Estados: `draft`, `review` y `published`. Los borradores y las revisiones llevan `draft: true` en Quarto; los publicados, `draft: false`. El sitio omite los borradores, pero GitHub sigue mostrando lo que se haya subido.
+
+La clase `complete` requiere todos los controles aprobados. La clase `descriptive_with_reservations` admite calidad de datos condicionada únicamente si la conclusión acotada está sustentada, la discrepancia y su efecto quedan explícitos en artículo y auditoría, y las demás puertas están aprobadas. No es un cierre definitivo ni una certificación independiente. Si la incertidumbre invalida el hallazgo, no publicar.
+
+## Uso operativo
+
+Clonar el repositorio y ejecutar desde su raíz:
+
+```sh
+python -m pip install -r scripts/editorial-requirements.txt
+python scripts/new_research.py 2027-001 --title "Título provisional"
+python scripts/check_research.py
+```
+
+El creador no sobreescribe carpetas ni publica. Completar el expediente en privado y probar el análisis. El contrato de reproducción pública actual es Python: ejecutar el script con `--output-dir`, recibir por lo menos una figura y un JSON numérico de referencia; definir requisitos por estudio. Un flujo en R, GIS u otro lenguaje requerirá incorporar y probar su runner antes de la publicación automatizada.
+
+Antes de liberar una versión:
+
+1. Registrar las decisiones y evidencias en QAQC y las seis puertas del manifiesto; declarar artefactos (dato, código, dependencias, figura y resultado) con su SHA-256 (generar con `python scripts/seal_release.py AAAA-NNN`; el comando no aprueba ningún control).
+2. Completar la cita en CFF y el registro de cambios. Revisar licencias y autorizaciones.
+3. Comprobar el resultado numérico con `python scripts/check_research.py --reproduce --isolated`. Sin `--isolated`, usa el entorno actual.
+4. Marcar `published` y `draft: false` **solo tras autorización editorial**. Generar el catálogo con `python scripts/build_catalog.py`. Ejecutar de nuevo los controles, renderizar y revisar el sitio.
+5. Confirmar la publicación y los enlaces. No sustituir resultados publicados en silencio.
+
+El flujo de GitHub Actions ejecuta estos controles en un trabajo con acceso de lectura, repite los análisis publicados con entornos separados, y solo después permite render y despliegue. Comprueba hashes y compara JSON de resultados; verifica la generación de las figuras, no sus bytes exactos. No reemplaza la comprobación de las fuentes, la revisión de metodología ni la inspección gráfica y de derechos.
 
 ## Licencias y citación
 
-Propuesta: MIT para código propio y CC BY 4.0 para texto y gráficos propios, previa confirmación de titularidad. Los datos de terceros conservan sus condiciones originales. No aplicar una licencia general a material sin derechos verificados. Registrar versión, autor, fecha, URL y DOI cuando exista.
+Como orientación, MIT para código propio y CC BY 4.0 para contribuciones originales a textos, datos y gráficos, con confirmación de titularidad y condiciones por estudio. No imponer una licencia global sobre insumos de terceros. Registrar autor, título, fecha, identificador, versión, URL estable y DOI si existe; nunca inventar DOI. Incorporar el expediente a una versión archivada para citación cuando se cierren las reservas pertinentes.
 
 ## Correcciones
 
-Conservar historial Git; documentar errores, cambios de metodología y revisiones de datos. No sustituir silenciosamente resultados publicados.
+Conservar historial Git, elecciones metodológicas anteriores y resultados publicados. Incrementar versión si cambian datos, código o conclusiones; actualizar auditoría, cita, manifiesto y registro de cambios. Identificar las versiones sustituidas y explicar qué cambió y por qué.
+
+Ver también el [estándar editorial](editorial-standard.qmd) y la [guía gráfica](visual-standards.qmd).

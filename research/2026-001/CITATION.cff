@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Si utiliza estos resultados, cite la investigación, su versión y las fuentes originales.
+title: "Más toneladas, menos diversidad"
+authors:
+  - given-names: Gonzalo
+    family-names: Guerra Penagos
+version: "1.0.0"
+date-released: "2026-12-19"
+url: https://goguerra.github.io/urban-transport-chronicles/research/2026-001/index.html
+repository-code: https://github.com/goguerra/urban-transport-chronicles

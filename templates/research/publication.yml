@@ -1,0 +1,20 @@
+schema_version: 1
+version: "0.1.0"
+# complete o descriptive_with_reservations, solo al liberar una versión.
+publication_class: null
+reservations: []
+checks:
+  provenance: {status: pending, evidence: QAQC.md, note: ""}
+  reuse: {status: pending, evidence: REUSE.md, note: ""}
+  data_quality: {status: pending, evidence: QAQC.md, note: ""}
+  reproduction: {status: pending, evidence: QAQC.md, note: ""}
+  visuals: {status: pending, evidence: QAQC.md, note: ""}
+  editorial: {status: pending, evidence: QAQC.md, note: ""}
+# Campos por artefacto: path, role (data/code/dependencies/figure/results/style), sha256.
+artifacts: []
+reproduction:
+  runner: python
+  script: null
+  requirements: null
+  expected_json: null
+  expected_figures: []

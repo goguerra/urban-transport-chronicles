@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Si utiliza los resultados, cite la investigación y sus fuentes."
+title: "Título provisional"
+authors:
+  - given-names: Gonzalo
+    family-names: Guerra Penagos
+version: "0.1.0"

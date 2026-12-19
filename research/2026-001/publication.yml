@@ -1,0 +1,63 @@
+schema_version: 1
+version: 1.0.0
+publication_class: descriptive_with_reservations
+reservations:
+- 'ANI 2024–2025: captura archivada, no nueva descarga; diferencia con comunicado
+  de ANI 2024 sin conciliar.'
+- Coberturas históricas distintas; años ausentes no imputados. No se afirma un total
+  nacional homogéneo.
+- Descarga de microdatos de Supertransporte no disponible en la revisión; solicitud
+  enviada a la entidad.
+checks:
+  provenance:
+    status: pass
+    evidence: QAQC.md
+    note: Contraste de fuentes originales y captura archivada; recorte secundario
+      identificado.
+  reuse:
+    status: pass
+    evidence: REUSE.md
+    note: Solo compilación factual y código propio; no se distribuyen originales de
+      terceros.
+  data_quality:
+    status: conditional
+    evidence: QAQC.md
+    note: Cifras históricas con coberturas diferentes y discrepancias interfuentes
+      abiertas; comparación acotada a captura.
+  reproduction:
+    status: pass
+    evidence: README.md
+    note: Script público ejecutado con 35 observaciones; JSON numérico y figura de
+      referencia.
+  visuals:
+    status: pass
+    evidence: QAQC.md
+    note: Gráfica revisada visualmente; unidades, fuente, límites y estilo UTC.
+  editorial:
+    status: pass
+    evidence: CHANGELOG.md
+    note: Versión publicada tras autorización de avanzar del autor; no equivale a
+      evaluación académica independiente.
+artifacts:
+- path: data/observaciones.csv
+  role: data
+  sha256: e6eccc4def2a91c58efe37c6a4876aebcefe11f9386abb79afa34ee2c7e7f390
+- path: reproduce_public.py
+  role: code
+  sha256: ff80e53b161ebc6b6d607b74064faef4e9233f68247c7c51f283f8905701c679
+- path: requirements.txt
+  role: dependencies
+  sha256: fe69a1803298976b331cedee2caa751426a71d4bd55e77ca1a765803bb7ee2b5
+- path: assets/utc_2026_001.svg
+  role: figure
+  sha256: e35df1bcde3b5f16120b82b56c042fd4cf4656ac786c6893f7c2504dea6a512e
+- path: assets/qaqc_results.json
+  role: results
+  sha256: 1407aec5aa9701c1b315bbe39d154c4269eaef6931e98e849e9e87457c10f4ff
+reproduction:
+  runner: python
+  script: reproduce_public.py
+  requirements: requirements.txt
+  expected_json: assets/qaqc_results.json
+  expected_figures:
+  - assets/utc_2026_001.svg

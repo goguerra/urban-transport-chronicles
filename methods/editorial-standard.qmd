@@ -1,0 +1,40 @@
+---
+title: Estándar editorial UTC
+subtitle: "Versión 1.0 · 19 de diciembre de 2026"
+---
+
+## Propósito
+
+Explicar cómo cambian el transporte, la movilidad y la accesibilidad mediante evidencia verificable. Escribir para lectores interesados y exigentes, no solo especialistas. Una investigación debe aportar una pregunta, un hallazgo y un método que otros puedan examinar.
+
+## Voz
+
+- Precisión antes que espectacularidad. Títulos breves que expresen el hallazgo y subtítulos que delimiten el tema y el periodo.
+- Español claro, profesional y directo. Explicar los conceptos técnicos al primer uso; evitar adjetivos grandilocuentes, jerga y lugares comunes.
+- Abrir con la tensión que justifica el estudio: qué creíamos, qué muestran las cifras o qué cambia. No escribir una introducción genérica.
+- Separar observación, cálculo, interpretación e hipótesis. Si algo no está demostrado, decirlo. No confundir asociación con causalidad ni escenario con predicción.
+- Mostrar el contraste pertinente: magnitudes absolutas, porcentajes con denominador, cambios en puntos porcentuales, tendencias y rupturas de serie.
+
+## Arquitectura de una publicación
+
+1. Titular y subtítulo informativos.
+2. Una apertura que sintetice la pregunta y el principal resultado.
+3. Evidencia ordenada por hallazgos; una gráfica o mapa cuando explique mejor la comparación.
+4. Interpretación y sus límites: qué significa y qué no podemos concluir.
+5. Notas metodológicas, acceso a datos, código, auditoría y referencia citable.
+
+No forzar una plantilla rígida de encabezados si la evidencia requiere otra estructura. No introducir numeración decorativa, iconografía ornamental ni bloques de texto que repitan la gráfica.
+
+## Identidad
+
+Inter, con Helvetica y Arial como alternativas; diseño suizo y señalética de transporte como referencia. Fondo marfil, tinta negra y ocre como acento. Mantener la [identidad gráfica vigente](visual-standards.qmd), que define color, tipografía, gráficos, cartografía y logotipo. La inspiración editorial no implica reproducir la identidad de otras publicaciones.
+
+En cada figura: titular que diga algo, unidad y universo de referencia, etiquetas próximas a la evidencia, fuente, fecha de corte y firma UTC. Verificar tamaño de lectura móvil y contraste. En mapas, separar zonas sin datos de valores cero y usar clases comparables al contrastar escenarios.
+
+## Distribución
+
+El artículo y su expediente en UTC son la referencia. LinkedIn y otros canales presentan una síntesis fiel, una figura legible y el enlace a la investigación. No publicar afirmaciones adicionales en redes sin documentarlas primero.
+
+## Referencia
+
+Consultar el [protocolo reproducible](research-protocol.qmd) antes del cierre editorial. La [primera investigación publicada](../research/2026-001/index.qmd) es la referencia inicial para este estándar: resultados concisos, perspectiva histórica, límites explícitos y acceso a los cálculos.
