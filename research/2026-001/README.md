@@ -1,27 +1,26 @@
 # UTC-2026-001 · Más toneladas, menos diversidad
 
-Carga ferroviaria en Colombia, 1951–2025. Versión 0.2.0 — borrador.
+Carga ferroviaria en Colombia, 1951–2025. Versión pública 1.0.0 — 19 de diciembre de 2026. Análisis descriptivo; revisión abierta.
 
-Se conserva el planteamiento de la gráfica original de LinkedIn: no confundir mayor volumen de carga de largo plazo con diversificación de mercancías. El análisis reciente separa la comparación por productos ANI 2024–2025 de los registros por corredor y de los cortes históricos heterogéneos.
+## Reproducir los resultados publicados
 
-## Reproducción
-
-Desde la raíz del repositorio, con Python 3.10 o superior (probado con Matplotlib 3.10.8):
+Desde la raíz del repositorio, con Python 3.10+:
 
 ```sh
 python -m venv .venv
-# Active el entorno virtual según su sistema operativo.
+# Active el entorno virtual según su sistema.
 python -m pip install -r research/2026-001/requirements.txt
-python research/2026-001/reproduce.py --data-dir /ruta/a/insumos --output-dir /ruta/a/resultados
+python research/2026-001/reproduce_public.py
 ```
 
-El script lee tres CSV descritos en [data/README.md](data/README.md), ejecuta controles, crea `utc_2026_001.png`, `utc_2026_001.svg` y `qaqc_results.json`. No requiere red y utiliza la guía de estilo de UTC; se recomienda instalar Inter. No imputa datos ni convierte corredores en productos.
+Lee [observaciones.csv](data/observaciones.csv), genera PNG, SVG y JSON de auditoría en `research/2026-001/figures/`. Requiere solo la dependencia indicada; no necesita red ni archivos privados. Se recomienda instalar Inter. La [figura publicada](assets/utc_2026_001.svg) y el [resultado QAQC](assets/qaqc_results.json) son salidas de esta ejecución.
+
+`reproduce.py` se conserva como versión de auditoría de los tres insumos privados; no es necesario para reproducir la figura pública.
 
 ## Expediente
 
-- [Artículo](index.qmd): borrador Quarto con resultados y límites.
-- [Auditoría](QAQC.md): fuentes previas, controles y pendientes.
-- [Metadatos](metadata.yml): identificación y situación editorial.
-- [Datos](data/README.md): inventario y condiciones de reproducción.
+- [Artículo](index.qmd) · [Auditoría](QAQC.md) · [Metadatos](metadata.yml)
+- [Datos, diccionario y fuentes](data/README.md)
+- [Condiciones de reutilización](REUSE.md)
 
-La versión se ejecutó y verificó con los originales recuperados por el investigador. El repositorio es público: los datos fuente y las figuras no se incluyen hasta establecer derechos de reutilización y trazabilidad. El artículo permanece marcado como borrador. Por tanto, terceras personas aún necesitan obtener los insumos para reproducir el análisis completo.
+La compilación factual y sus cálculos seleccionados no son la base nacional completa. No incluye archivos fuente o capturas de terceros. No se ha reconciliado la captura ANI con el conjunto abierto detallado de Supertransporte, ni con cifras distintas publicadas por ANI. No presentar los datos de 2025 como total nacional.
