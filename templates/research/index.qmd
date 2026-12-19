@@ -1,0 +1,14 @@
+---
+title: Título provisional
+draft: true
+---
+
+## Pregunta
+
+## Datos y métodos
+
+## Resultados
+
+## Limitaciones
+
+## Referencias
