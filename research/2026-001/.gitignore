@@ -1,0 +1,7 @@
+# Local research inputs: only publish after provenance and reuse conditions are documented.
+/data/*.csv
+/data/*.xlsx
+/data/*.png
+/data/*.pdf
+/figures/
+/__pycache__/
