@@ -1,17 +1,19 @@
-"""UTC visual standards v1.0: Matplotlib."""
+"""UTC visual standards v2.0: Matplotlib."""
 from matplotlib import pyplot as plt
 from cycler import cycler
 
-COLORS = ["#174C49", "#B37C38", "#416B91", "#A34E49", "#82958E"]
+COLORS = ["#141414", "#986815", "#416B91", "#174C49", "#A34E49"]
 PAPER = "#FAF9F5"
-INK = "#202D2B"
+INK = "#141414"
 
 def apply():
     plt.rcParams.update({
         "figure.facecolor": PAPER, "axes.facecolor": PAPER,
         "text.color": INK, "axes.labelcolor": INK,
         "xtick.color": INK, "ytick.color": INK,
-        "font.family": "DejaVu Sans",
+        "font.family": "sans-serif",
+        "font.sans-serif": ["Inter", "Helvetica", "Arial", "DejaVu Sans"],
+        "axes.titleweight": "bold",
         "axes.prop_cycle": cycler(color=COLORS),
         "axes.spines.top": False, "axes.spines.right": False,
         "axes.spines.left": False, "axes.grid": True,
