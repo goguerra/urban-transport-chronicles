@@ -1,0 +1,31 @@
+---
+title: Protocolo de investigación reproducible
+subtitle: UTC · Versión 1.0
+---
+
+## Alcance
+
+Cada estudio debe tener una pregunta verificable, alcance espacial y temporal, autoría, fecha de corte y estado editorial. Separar evidencia observada, estimaciones y escenarios. No publicar información confidencial, personal o de terceros sin autorización.
+
+## Estructura
+
+Cada estudio reside en research/AAAA-NNN/ con index.qmd, README.md, metadata.yml, QAQC.md, references.bib, data/, scripts/ y figures/. Documentar dependencias y versiones. Los datos originales son inmutables; registrar fuente, URL, fecha de acceso, licencia, unidades y transformaciones. Si no pueden redistribuirse, proporcionar instrucciones de acceso y no incluir copias.
+
+## Puertas de control
+
+1. Definir pregunta, alcance y fuentes.
+2. Verificar procedencia, permisos, cobertura y diccionario de datos.
+3. Validar duplicados, faltantes, unidades, agregaciones y reconciliación con totales oficiales.
+4. Ejecutar el análisis desde un entorno limpio; registrar dependencias, comandos y resultados.
+5. Revisar cifras, gráficos, mapas, citas, accesibilidad y limitaciones.
+6. Aprobar editorialmente; publicar versión identificada y registrar cambios.
+
+No publicar resultados como definitivos hasta superar todos los controles. Los borradores se mantienen fuera de la compilación pública.
+
+## Licencias y citación
+
+Propuesta: MIT para código propio y CC BY 4.0 para texto y gráficos propios, previa confirmación de titularidad. Los datos de terceros conservan sus condiciones originales. No aplicar una licencia general a material sin derechos verificados. Registrar versión, autor, fecha, URL y DOI cuando exista.
+
+## Correcciones
+
+Conservar historial Git; documentar errores, cambios de metodología y revisiones de datos. No sustituir silenciosamente resultados publicados.
