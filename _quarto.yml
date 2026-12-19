@@ -4,7 +4,6 @@ project:
   render:
     - "**/*.qmd"
     - "!templates/**"
-    - "!research/2026-001/**"
 website:
   title: The Urban Transport Chronicles
   favicon: assets/utc-favicon.svg
