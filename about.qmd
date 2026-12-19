@@ -1,0 +1,5 @@
+---
+title: Acerca de UTC
+---
+
+Iniciativa de investigación independiente de Gonzalo Guerra Penagos, fundada en Bogotá en 2011. El portal promueve la transparencia metodológica y la reutilización responsable de datos y código.
