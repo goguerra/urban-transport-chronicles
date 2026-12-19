@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+ :root { --utc-ink:#141414; --utc-green:#141414; --utc-copper:#C99328; --utc-paper:#faf9f5; --utc-muted:#646464; }
+body { background:var(--utc-paper); color:var(--utc-ink); font-family:Inter,Helvetica,Arial,sans-serif; line-height:1.65; }
+.navbar { background:var(--utc-paper)!important; border-bottom:3px solid var(--utc-copper); }
+.navbar .navbar-brand,.navbar .nav-link { color:#141414!important; }
+.navbar .nav-link:hover { text-decoration:underline; }
+h1,h2,h3 { font-family:Inter,Helvetica,Arial,sans-serif; font-weight:700; letter-spacing:-.025em; color:var(--utc-ink); }
+h1 { font-size:clamp(2rem,5vw,3.5rem); }
+h2 { border-top:1px solid #c7cbc4; padding-top:1rem; }
+a { color:#141414; text-underline-offset:3px; }
+a:hover { color:#85531e; }
+.utc-kicker { font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--utc-muted); }
+.utc-hero { border-top:5px solid var(--utc-copper); border-bottom:1px solid #c7cbc4; padding:2rem 0; margin:1rem 0 2rem; }
+.utc-hero h2 { font-size:clamp(2rem,4vw,3rem); border:0; padding:0; }
+.utc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; }
+.utc-panel { border-top:3px solid var(--utc-green); padding:1rem 0; }
+.utc-panel h3 { margin-top:0; }
+.utc-panel p { color:var(--utc-muted); }
+footer { border-top:1px solid #c7cbc4; }
+
+.navbar-logo { max-height:36px; }
+.utc-brand img { width:min(100%,420px); height:auto; }
+
+:root { --bs-font-sans-serif: Inter, Helvetica, Arial, sans-serif; --bs-body-font-family: var(--bs-font-sans-serif); --bs-body-bg: #FAF9F5; --bs-body-color: #141414; --bs-link-color: #141414; }
+html, body, h1,h2,h3,h4,h5,h6, .navbar, .navbar-brand, .nav-link, .quarto-title, .title, .subtitle, .sidebar, .caption, figcaption, button, input, select { font-family: Inter, Helvetica, Arial, sans-serif !important; }
+#quarto-header, #quarto-header .navbar { border-top: 0 !important; border-bottom: 2px solid #C99328 !important; }
+.navbar .nav-link.active { color:#141414!important; text-decoration:underline; text-decoration-color:#C99328; text-underline-offset:6px; }
+main a { color:#141414!important; }
+.utc-brand { margin: 1.5rem 0; }
+.utc-brand img { display:block; width: min(100%, 420px); }
+.utc-hero { border-top:0; padding-top:0; }
