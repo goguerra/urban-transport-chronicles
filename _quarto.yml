@@ -3,9 +3,11 @@ project:
   output-dir: _site
 website:
   title: The Urban Transport Chronicles
+  favicon: assets/utc-favicon.svg
   navbar:
-    background: "#174C49"
-    foreground: "#FFFFFF"
+    background: "#FAF9F5"
+    foreground: "#141414"
+    logo: assets/utc-favicon.svg
     left:
       - text: Inicio
         href: index.qmd
