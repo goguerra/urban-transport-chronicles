@@ -8,3 +8,5 @@ Cada investigación documentará sus métodos, scripts, dependencias y controles
 
 - [Manual de identidad gráfica v2.0](visual-standards.qmd)
 - [Plantillas Python y R](https://github.com/goguerra/urban-transport-chronicles/tree/main/scripts)
+
+- [Protocolo de investigación reproducible v1.0](research-protocol.qmd)
