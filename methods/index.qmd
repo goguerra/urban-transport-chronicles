@@ -3,3 +3,8 @@ title: Metodologías
 ---
 
 Cada investigación documentará sus métodos, scripts, dependencias y controles de calidad.
+
+## Estándares UTC
+
+- [Manual de identidad gráfica v1.0](visual-standards.qmd)
+- [Plantillas Python y R](https://github.com/goguerra/urban-transport-chronicles/tree/main/scripts)
