@@ -1,5 +1,30 @@
 <!-- Generado por scripts/build_catalog.py. No editar a mano. -->
 
+## Bogotá a pie: más cobertura, no necesariamente más acceso
+
+**UTC-2027-001 · v1.0.0** — 112 UPZ históricas de Bogotá D.C., Colombia, 2026–2035 (escenarios 2028, 2030 y 2035).
+
+Matrices de impedancia, celdas modeladas y agregados por subsistema, horizonte, UPZ, localidad y grupo; proyecciones seleccionadas y código público de reproducción. Insumos primarios y geometrías de accesos separados.
+
+- [Descargar brechas_UPZ_v7.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/brechas_UPZ_v7.csv)
+- [Descargar brechas_localidad_v8.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/brechas_localidad_v8.csv)
+- [Descargar celdas_brechas_v8.csv.gz](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/celdas_brechas_v8.csv.gz)
+- [Descargar cobertura_2026_v4.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/cobertura_2026_v4.csv)
+- [Descargar escenarios_UPZ_v5.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/escenarios_UPZ_v5.csv)
+- [Descargar escenarios_localidad_v5.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/escenarios_localidad_v5.csv)
+- [Descargar escenarios_poblacion_fija_v5.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/escenarios_poblacion_fija_v5.csv)
+- [Descargar matrices_celdas.npz](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/matrices_celdas.npz)
+- [Descargar perfil_grupos_v8.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/perfil_grupos_v8.csv)
+- [Descargar proyecciones_UPZ.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/proyecciones_UPZ.csv)
+- [Descargar proyectos_v5.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/proyectos_v5.csv)
+- [Descargar qa_comparativo_v7.json](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/qa_comparativo_v7.json)
+- [Descargar resumen_brechas_v8.json](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/resumen_brechas_v8.json)
+- [Descargar sensibilidad_v4.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/sensibilidad_v4.csv)
+- [Diccionario y fuentes](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2027-001/data)
+- [Código y auditoría](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2027-001)
+- [Condiciones de reutilización](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/REUSE.md)
+- [Investigación asociada](../research/2027-001/index.qmd)
+
 ## Más toneladas, menos diversidad
 
 **UTC-2026-001 · v1.0.0** — Colombia, 1951–2025.

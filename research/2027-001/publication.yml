@@ -1,0 +1,131 @@
+schema_version: 1
+version: 1.0.0
+publication_class: descriptive_with_reservations
+reservations:
+- Escenarios de infraestructura hipotéticos; accesos aproximados y sin validación
+  de campo.
+- Corte de oferta 17 de diciembre de 2026; apertura parcial de la Avenida 68 el 19
+  de diciembre no incorporada.
+- Denominadores de población fija y proyecciones oficiales diferenciados; enlaces
+  no comprobados separados de brecha.
+- Reproducción pública desde matrices de costos; no reconstrucción del extracto OSM,
+  ni evaluación de servicio, tiempos puerta a puerta o accesibilidad universal.
+checks:
+  provenance:
+    status: pass
+    evidence: SOURCES.md
+    note: Fuentes archivadas y fichas oficiales verificadas; fechas, alcance y actualización
+      posterior al corte documentados.
+  reuse:
+    status: pass
+    evidence: REUSE.md
+    note: Atribuciones específicas, licencia de contribuciones propias y selección
+      pública de resultados; fuentes primarias y geometrías de accesos separadas;
+      oferta ODbL por solicitud.
+  data_quality:
+    status: conditional
+    evidence: QAQC.md
+    note: Estimaciones descriptivas con reservas, no cobertura observada ni garantía
+      de apertura.
+  reproduction:
+    status: pass
+    evidence: QAQC.md
+    note: V4/V5/V7 repetidos desde archivos originales y paquete público desde matrices;
+      resultados comparados.
+  visuals:
+    status: pass
+    evidence: QAQC.md
+    note: Figuras revisadas visualmente; corte, población, unidades y límites documentados.
+  editorial:
+    status: pass
+    evidence: CHANGELOG.md
+    note: Autorización de avance del autor; publicación descriptiva con reservas,
+      no evaluación académica independiente.
+artifacts:
+- path: data/brechas_UPZ_v7.csv
+  role: data
+  sha256: a963917a13a8fa32046b175aa35f03a1ac50e7a5578806406d11c0cc57fac104
+- path: data/brechas_localidad_v8.csv
+  role: data
+  sha256: 82dfe76286897d0c0fc65fa799e9992460c1f2aa1ef39426d1846ca1b4fbfeec
+- path: data/celdas_brechas_v8.csv.gz
+  role: data
+  sha256: 33ded35c80e571adc8631f01393601ec95e875954a4c674b11fbe9e916f6d705
+- path: data/cobertura_2026_v4.csv
+  role: data
+  sha256: 6cc3ef91884b84dc49fa134239f90034cb9b49db8f1855c6337206be1a591dda
+- path: data/escenarios_UPZ_v5.csv
+  role: data
+  sha256: 221114b2e880ca17adab1d3dac8b5c7a198e2b76e4543e24b2f9db8db45d812c
+- path: data/escenarios_localidad_v5.csv
+  role: data
+  sha256: fa26be93d3aa0949bf2e6f0e9bc2c081718228487516eb1eb60b49906eece8b5
+- path: data/escenarios_poblacion_fija_v5.csv
+  role: data
+  sha256: 0021a57b66d9f97567986d583e01811698ba8d4ef5ea5b59bc30e5b87e7f1fe1
+- path: data/matrices_celdas.npz
+  role: data
+  sha256: 87c9bd426e2d9de02e7c4128b17fdcbcd6b9a0fd029795d1a6c19c489b0c54ab
+- path: data/perfil_grupos_v8.csv
+  role: data
+  sha256: 3b6f8a12ae07ae978b8e7ff82ca8bc4842e3608b032fdcdc3b503f2bb69c0a8b
+- path: data/proyecciones_UPZ.csv
+  role: data
+  sha256: 9f5545ad46b967b9c187add11c69081ff16fe9e0e42eff1f384947534f1f9a04
+- path: data/proyectos_v5.csv
+  role: data
+  sha256: e1cc5898ff87276eadd361bb9137977b686508510a35c7d5320e24b7d205bc50
+- path: data/qa_comparativo_v7.json
+  role: data
+  sha256: b523c9fedd40263ed5b0d13556a0811f3571ec117915e8a3347671fb6e20a657
+- path: data/resumen_brechas_v8.json
+  role: data
+  sha256: 76932a57ab68955b3ee8552f24889cc069e878dab75d5ea3f0026850487a21f4
+- path: data/sensibilidad_v4.csv
+  role: data
+  sha256: d3f4d1d505d96a4c56f77aae778559178f28c67b462c933f3030783a79e43e01
+- path: figures/01_cobertura_2026.png
+  role: figure
+  sha256: 38ab123f2bcdbeb0beb27866d347d6e640e0a8a4e51f3b6a897812594048d5de
+- path: figures/01_cobertura_2026.svg
+  role: figure
+  sha256: 60fadad5226f60b79f85a627b3d2e683185c16949ce4f3ec54d45829eb91c008
+- path: figures/02_evolucion_2026_2035.png
+  role: figure
+  sha256: 3b358dbd5bce3b0451f0b7b550020d09d75db0b055f9464c8a217bc27edb902d
+- path: figures/02_evolucion_2026_2035.svg
+  role: figure
+  sha256: 60c9ec1521effe0a414aee96d47691bfcea0323979c72cc7fede18b9a30e6df9
+- path: figures/03_brechas.png
+  role: figure
+  sha256: 3172a2381ea10caf2f08d5e9df50a262b36caceec4f7c57e150d1131881dc01f
+- path: figures/03_brechas.svg
+  role: figure
+  sha256: 53a25efb201b61b9fa985d632152ab3736a69e4394229d56fb792ee5df1d5000
+- path: results/resultados.json
+  role: results
+  sha256: 896b346e3292491313a542c9bb24d875222cb2dde2c123cc082a34f40c983765
+- path: code/Inter_400Regular.ttf
+  role: style
+  sha256: a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50
+- path: code/Inter_700Bold.ttf
+  role: style
+  sha256: fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e
+- path: code/OFL.txt
+  role: style
+  sha256: 5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57
+- path: code/reproduce.py
+  role: code
+  sha256: 212ff73fb02af8fc06159881297c04507bb71471f64d7bee4f3793d7ab99b04c
+- path: code/requirements.txt
+  role: dependencies
+  sha256: 4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a
+reproduction:
+  runner: python
+  script: code/reproduce.py
+  requirements: code/requirements.txt
+  expected_json: results/resultados.json
+  expected_figures:
+  - figures/01_cobertura_2026.png
+  - figures/02_evolucion_2026_2035.png
+  - figures/03_brechas.png

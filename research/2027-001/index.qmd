@@ -1,0 +1,84 @@
+---
+title: "Bogotá a pie: más cobertura, no necesariamente más acceso"
+subtitle: "La red de transporte público en 2026 y sus posibles transformaciones hasta 2035"
+author: "Gonzalo Guerra Penagos"
+description: "Cobertura peatonal potencial del transporte público de Bogotá y brechas territoriales en escenarios de infraestructura futura."
+draft: false
+date: "2026-12-20"
+bibliography: references.bib
+---
+
+*UTC-2027-001 · v1.0.0 · corte del modelo: 18 de diciembre de 2026.*
+
+::: {.callout-note title="Alcance temporal"}
+El modelo utiliza la oferta del 17 de diciembre de 2026. El 19 de diciembre [entraron en servicio cuatro estaciones de la Avenida 68](https://bogota.gov.co/mi-ciudad/movilidad/2026-12/rutas-transmilenio-que-operan-por-carrera-68-en-bogota-diciembre-2026), después del corte. Se conserva la fotografía histórica para garantizar la comparabilidad de los escenarios: no representa la oferta disponible el día de publicación.
+:::
+
+Cerca de 96 de cada 100 habitantes del universo urbano modelado de Bogotá pueden alcanzar una parada del transporte público en 15 minutos a pie. Sin embargo, al considerar exclusivamente la red estructurante —troncales y cables de la red actual— esa proporción cae a 34 de cada 100.
+
+Bogotá no parte de una ciudad sin transporte público. Parte de una red cuya extensión territorial depende en buena medida de los servicios zonales. La expansión de los corredores de mayor jerarquía podría cambiar esa composición, pero acercar una estación no es lo mismo que acercar una oportunidad.
+
+## Una red extensa, pero desigual
+
+El sistema integrado alcanza potencialmente al 95,9% de la población de referencia a 15 minutos a pie. La cobertura troncal es 33,0%; la de los cables, 1,4%. Las coberturas de los subsistemas se superponen y, por tanto, no se pueden sumar. A cinco minutos, la cobertura integrada es 88,3%, mientras la estructurante es 4,5%.
+
+![Cobertura potencial por subsistema de transporte, 2026](figures/01_cobertura_2026.png)
+
+La elevada cobertura integrada no demuestra que el servicio sea suficiente. Una parada próxima puede tener baja frecuencia, rutas que no responden a los destinos de los usuarios o barreras de acceso que el modelo no representa. La cobertura es una condición necesaria, no una medida del tiempo total de viaje ni de la accesibilidad a empleo, educación o salud.
+
+## Qué podría cambiar hasta 2035
+
+Se construyeron cuatro escenarios acumulativos de infraestructura. A la red actual se añaden, en 2028, la primera línea del metro, la Avenida 68, estaciones pendientes de Ciudad de Cali y el cable San Cristóbal; en 2030, RegioTram de Occidente y el corredor norte de la Séptima; y en 2035, la segunda línea del metro, RegioTram del Norte, la Nueva Calle 13 y el cable Potosí. Las fechas son hipótesis de escenarios, no compromisos contractuales de apertura. La incorporación de la Avenida 68 en 2028 representa el corredor modelado completo respecto al corte, no la fecha de apertura de sus primeras estaciones.
+
+| Horizonte | Red estructurante | Sistema integrado |
+|:--|--:|--:|
+| 2026 | 34,2% | 95,9% |
+| 2028 | 43,2% | 95,9% |
+| 2030 | 48,0% | 95,9% |
+| 2035 | 56,7% | 95,9% |
+
+*Porcentaje de habitantes a 15 minutos a pie. Población fija: 7.914.911 residentes de referencia (2026).*
+
+![Evolución de la cobertura estructurante e integrada](figures/02_evolucion_2026_2035.png)
+
+Aislando el efecto de las nuevas estaciones, la red estructurante ganaría aproximadamente 1,78 millones de residentes dentro del umbral: 22,5 puntos porcentuales adicionales. A 15 minutos, la cobertura integrada permanece prácticamente igual, porque la red zonal y alimentadora existente ya llega a gran parte de esos sectores. Esto no significa que la infraestructura nueva carezca de valor: significa que la proximidad física a algún servicio no captura su capacidad, conectividad ni velocidad.
+
+## Las brechas que persisten
+
+Para examinar quiénes podrían permanecer lejos de la red estructurante, se adoptaron las proyecciones SDP–DANE por UPZ de cada año, sin alterar la distribución espacial relativa dentro de cada UPZ. Aquí el denominador es diferente al del escenario de población fija: 7.902.685 habitantes en 2026 y 7.768.475 en 2035.
+
+| Clasificación a 15 minutos | 2026 | 2035 |
+|:--|--:|--:|
+| Cubierta por red estructurante | 2,71 M | 4,24 M |
+| Solo otros servicios | 4,87 M | 3,19 M |
+| Fuera de toda la red modelada | 79.584 | 80.933 |
+| Enlace peatonal no comprobado | 243.581 | 255.565 |
+| Brecha estructurante con enlace válido | 4,95 M | 3,27 M |
+
+*La brecha suma «solo otros servicios» y «fuera de toda la red modelada»; excluye los enlaces no comprobados. Los porcentajes usan toda la población proyectada. Cifras redondeadas.*
+
+![Distribución de clases de cobertura, 2026 y escenario 2035](figures/03_brechas.png)
+
+En el escenario de 2035, el 42,1% de la población modelada permanecería en la brecha estructurante con enlace válido, frente al 62,7% en 2026. El número se reduciría en 1,68 millones. La expansión de la red, con población oficial 2026 constante, reduciría la brecha en 1,77 millones; la reponderación demográfica posterior añade aproximadamente 95.000 personas a la brecha. Esta es una descomposición aritmética del escenario, no una inferencia causal.
+
+La distribución de la brecha también cambiaría: los contextos residenciales de estratos 1 y 2 representarían el 66,4% de la brecha en 2035, frente al 57,6% en 2026. Aunque la tasa de cobertura estructurante de ambos grupos mejora, su participación en la brecha aumenta. La estratificación por manzana aproxima el contexto residencial; no identifica el ingreso ni el estrato individual de cada habitante.
+
+## Proximidad y accesibilidad
+
+Una ciudad puede mejorar su cobertura sin reducir en la misma proporción los tiempos de viaje. El siguiente paso de investigación será analizar qué oportunidades laborales quedan al alcance de los residentes en distintos tiempos de viaje, incorporando caminata, espera, recorrido a bordo y transbordos. Esa es una pregunta distinta de la que responde este estudio.
+
+## Notas metodológicas
+
+- **Universo:** 112 UPZ históricas, 36.857 celdas poblacionales nominales de 100 m y población urbana estimada; excluye población rural fuera de la malla y municipios vecinos.
+- **Oferta:** GTFS del 29 de septiembre de 2026, día hábil de referencia jueves 17 de diciembre de 2026. Red de OpenStreetMap del 17 de diciembre, MDT IDECA 2025 y Copernicus DEM de respaldo. El umbral de 15 minutos se modela como 1.250 m equivalentes a 5 km/h en plano, ajustando pendientes, escaleras y barreras.
+- **Cobertura:** distancia de costo mínimo por red hasta al menos un acceso o parada modelada; el origen se enlaza hasta 100 m y las paradas ordinarias hasta 75 m, con controles de barreras. No representa una isócrona de desplazamiento en transporte público. Una celda no enlazada no demuestra ausencia de servicio.
+- **Escenarios:** infraestructura hipotética acumulada, red no estructurante constante. 107 estaciones futuras registradas, 102 enlazadas; 11 pasos hipotéticos en cerramientos. Algunas coordenadas son aproximaciones y los accesos no se validaron en campo. No se retiran servicios.
+- **Demografía:** V4–V5 ajustan la suma de las UPZ de 2026 a 7.914.911 mediante control de cabecera DANE; V7–V8 emplean las proyecciones oficiales por UPZ de cada año. El perfil usa proporciones de sexo y edad por UPZ y estratificación por manzana; no son datos individuales. No se proyecta redistribución intrazonal.
+- **Incertidumbre:** 96 estaciones del escenario actual conservan un centroide como proxy; la velocidad base y los enlaces son supuestos, y no existe validación de tiempos, accesos físicos o disponibilidad universal en campo.
+- **Fuentes principales:** GTFS TransMilenio [@gtfs]; OpenStreetMap [@osm]; población SDP–DANE [@sdp]; GHSL [@ghsl]; estratificación [@estrato]; MDT distrital [@mdt] y Copernicus DEM [@copdem]. Los enlaces oficiales de infraestructura, las fuentes precisas, las fechas de consulta y las reservas de reutilización se documentan en [SOURCES.md](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/SOURCES.md).
+
+## Datos, código y auditoría
+
+El [expediente público](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2027-001) permite recalcular las cifras de los gráficos a partir de matrices de impedancia por celda y proyecciones. Contiene el [diccionario de datos](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/data/README.md), [control de calidad](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/QAQC.md), [instrucciones de reproducción](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/README.md), [condiciones de reutilización](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/REUSE.md) y [ficha de citación](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/CITATION.cff). El [catálogo de datos](../../data/index.qmd) reúne las descargas.
+
+La reproducción pública comienza en matrices de resultados calculadas, no reconstruye el grafo peatonal original desde cero. Los archivos primarios y las geometrías de accesos se conservan separadamente. La capa de OSM se atribuye a © OpenStreetMap contributors; consultar las condiciones y el mecanismo de solicitud en el registro de reutilización.

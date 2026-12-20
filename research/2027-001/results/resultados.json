@@ -1,0 +1,251 @@
+{
+  "celdas": 36857,
+  "upz": 112,
+  "cobertura_actual": [
+    {
+      "componente": "Troncal",
+      "minutos": 5,
+      "poblacion_cubierta": 337913,
+      "porcentaje": 4.2693
+    },
+    {
+      "componente": "Troncal",
+      "minutos": 10,
+      "poblacion_cubierta": 1475179,
+      "porcentaje": 18.638
+    },
+    {
+      "componente": "Troncal",
+      "minutos": 15,
+      "poblacion_cubierta": 2613108,
+      "porcentaje": 33.015
+    },
+    {
+      "componente": "Zonal",
+      "minutos": 5,
+      "poblacion_cubierta": 6947318,
+      "porcentaje": 87.7751
+    },
+    {
+      "componente": "Zonal",
+      "minutos": 10,
+      "poblacion_cubierta": 7544321,
+      "porcentaje": 95.3178
+    },
+    {
+      "componente": "Zonal",
+      "minutos": 15,
+      "poblacion_cubierta": 7590291,
+      "porcentaje": 95.8986
+    },
+    {
+      "componente": "Alimentadores",
+      "minutos": 5,
+      "poblacion_cubierta": 1986733,
+      "porcentaje": 25.1011
+    },
+    {
+      "componente": "Alimentadores",
+      "minutos": 10,
+      "poblacion_cubierta": 3015502,
+      "porcentaje": 38.099
+    },
+    {
+      "componente": "Alimentadores",
+      "minutos": 15,
+      "poblacion_cubierta": 3583294,
+      "porcentaje": 45.2727
+    },
+    {
+      "componente": "Dual",
+      "minutos": 5,
+      "poblacion_cubierta": 232525,
+      "porcentaje": 2.9378
+    },
+    {
+      "componente": "Dual",
+      "minutos": 10,
+      "poblacion_cubierta": 837489,
+      "porcentaje": 10.5812
+    },
+    {
+      "componente": "Dual",
+      "minutos": 15,
+      "poblacion_cubierta": 1606286,
+      "porcentaje": 20.2944
+    },
+    {
+      "componente": "Cable",
+      "minutos": 5,
+      "poblacion_cubierta": 15583,
+      "porcentaje": 0.1969
+    },
+    {
+      "componente": "Cable",
+      "minutos": 10,
+      "poblacion_cubierta": 55656,
+      "porcentaje": 0.7032
+    },
+    {
+      "componente": "Cable",
+      "minutos": 15,
+      "poblacion_cubierta": 109278,
+      "porcentaje": 1.3807
+    },
+    {
+      "componente": "Sistema integrado",
+      "minutos": 5,
+      "poblacion_cubierta": 6988524,
+      "porcentaje": 88.2957
+    },
+    {
+      "componente": "Sistema integrado",
+      "minutos": 10,
+      "poblacion_cubierta": 7548437,
+      "porcentaje": 95.3698
+    },
+    {
+      "componente": "Sistema integrado",
+      "minutos": 15,
+      "poblacion_cubierta": 7591246,
+      "porcentaje": 95.9107
+    }
+  ],
+  "poblacion_fija": [
+    {
+      "horizonte": 2026,
+      "minutos": 5,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 353167.6326,
+      "pct_estructurante": 4.4621,
+      "cubierta_integrada": 6988524.1591,
+      "pct_integrada": 88.2957
+    },
+    {
+      "horizonte": 2026,
+      "minutos": 10,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 1529074.3072,
+      "pct_estructurante": 19.3189,
+      "cubierta_integrada": 7548437.4761,
+      "pct_integrada": 95.3698
+    },
+    {
+      "horizonte": 2026,
+      "minutos": 15,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 2709451.575,
+      "pct_estructurante": 34.2322,
+      "cubierta_integrada": 7591245.8815,
+      "pct_integrada": 95.9107
+    },
+    {
+      "horizonte": 2028,
+      "minutos": 5,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 528170.7998,
+      "pct_estructurante": 6.6731,
+      "cubierta_integrada": 6988774.6605,
+      "pct_integrada": 88.2988
+    },
+    {
+      "horizonte": 2028,
+      "minutos": 10,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 2071553.4355,
+      "pct_estructurante": 26.1728,
+      "cubierta_integrada": 7548591.3534,
+      "pct_integrada": 95.3718
+    },
+    {
+      "horizonte": 2028,
+      "minutos": 15,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 3417559.4842,
+      "pct_estructurante": 43.1787,
+      "cubierta_integrada": 7591245.8815,
+      "pct_integrada": 95.9107
+    },
+    {
+      "horizonte": 2030,
+      "minutos": 5,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 598029.7672,
+      "pct_estructurante": 7.5557,
+      "cubierta_integrada": 6989547.114,
+      "pct_integrada": 88.3086
+    },
+    {
+      "horizonte": 2030,
+      "minutos": 10,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 2312602.9273,
+      "pct_estructurante": 29.2183,
+      "cubierta_integrada": 7548660.9932,
+      "pct_integrada": 95.3727
+    },
+    {
+      "horizonte": 2030,
+      "minutos": 15,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 3798958.1439,
+      "pct_estructurante": 47.9975,
+      "cubierta_integrada": 7591245.8815,
+      "pct_integrada": 95.9107
+    },
+    {
+      "horizonte": 2035,
+      "minutos": 5,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 734063.1106,
+      "pct_estructurante": 9.2744,
+      "cubierta_integrada": 6992139.6877,
+      "pct_integrada": 88.3414
+    },
+    {
+      "horizonte": 2035,
+      "minutos": 10,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 2803787.8559,
+      "pct_estructurante": 35.4241,
+      "cubierta_integrada": 7548660.9932,
+      "pct_integrada": 95.3727
+    },
+    {
+      "horizonte": 2035,
+      "minutos": 15,
+      "poblacion": 7914911.0,
+      "cubierta_estructurante": 4486987.0164,
+      "pct_estructurante": 56.6903,
+      "cubierta_integrada": 7591245.8815,
+      "pct_integrada": 95.9107
+    }
+  ],
+  "brechas": [
+    {
+      "anio": 2026,
+      "poblacion": 7902685.0,
+      "cubierta_estructurante": 2705265.742,
+      "solo_otros_servicios": 4874254.3388,
+      "fuera_todo": 79583.7716,
+      "sin_enlace": 243581.1476,
+      "brecha_estructurante": 4953838.1104,
+      "pct_brecha": 62.6855,
+      "pct_cubierta_estructurante": 34.2322,
+      "pct_integrada": 95.9107
+    },
+    {
+      "anio": 2035,
+      "poblacion": 7768475.0,
+      "cubierta_estructurante": 4239046.3537,
+      "solo_otros_servicios": 3192930.8888,
+      "fuera_todo": 80933.2512,
+      "sin_enlace": 255564.5063,
+      "brecha_estructurante": 3273864.14,
+      "pct_brecha": 42.1429,
+      "pct_cubierta_estructurante": 54.5673,
+      "pct_integrada": 95.6684
+    }
+  ],
+  "brecha_2035_poblacion_2026": 3179047.9558
+}

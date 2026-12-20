@@ -1,0 +1,19 @@
+{
+  "2026": {
+    "total_original_v5": 7914911.0,
+    "cubierta_estructurante_v5": 2709451.575031925,
+    "cubierta_integrada_v5": 7591245.881455723,
+    "nuevamente_cubierta_estructurante_con_poblacion_fija": 1774790.1545676142
+  },
+  "2035": {
+    "total_original_v5": 7914911.0,
+    "cubierta_estructurante_v5": 4486987.016368471,
+    "cubierta_integrada_v5": 7591245.881455723,
+    "nuevamente_cubierta_estructurante_con_poblacion_fija": 1694143.3536239313
+  },
+  "descomposicion": {
+    "brecha_2026": 4953838.110406449,
+    "brecha_2035_con_poblacion_2026": 3179047.9558388353,
+    "brecha_2035": 3273864.139997954
+  }
+}

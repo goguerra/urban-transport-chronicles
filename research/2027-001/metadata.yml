@@ -1,0 +1,16 @@
+id: UTC-2027-001
+title: 'Bogotá a pie: más cobertura, no necesariamente más acceso'
+authors:
+- Gonzalo Guerra Penagos
+status: published
+version: 1.0.0
+spatial_scope: 112 UPZ históricas de Bogotá D.C., Colombia
+temporal_scope: 2026–2035 (escenarios 2028, 2030 y 2035)
+cutoff_date: '2026-12-18'
+publication_date: '2026-12-20'
+observations: 36857
+data_availability: Matrices de impedancia, celdas modeladas y agregados por subsistema,
+  horizonte, UPZ, localidad y grupo; proyecciones seleccionadas y código público de
+  reproducción. Insumos primarios y geometrías de accesos separados.
+reuse: Ver REUSE.md
+doi: null

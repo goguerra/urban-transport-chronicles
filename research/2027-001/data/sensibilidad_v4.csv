@@ -1,0 +1,163 @@
+escenario,velocidad_plano_kmh,componente,minutos,poblacion_cubierta,porcentaje,poblacion_modelada
+v3_referencia,5.0,Troncal,5,393959,4.9774,7914911
+v3_referencia,5.0,Troncal,10,1540809,19.4672,7914911
+v3_referencia,5.0,Troncal,15,2775827,35.0709,7914911
+v3_referencia,5.0,Zonal,5,7303200,92.2714,7914911
+v3_referencia,5.0,Zonal,10,7864260,99.3601,7914911
+v3_referencia,5.0,Zonal,15,7899886,99.8102,7914911
+v3_referencia,5.0,Alimentadores,5,2142978,27.0752,7914911
+v3_referencia,5.0,Alimentadores,10,3174149,40.1034,7914911
+v3_referencia,5.0,Alimentadores,15,3790613,47.892,7914911
+v3_referencia,5.0,Dual,5,254395,3.2141,7914911
+v3_referencia,5.0,Dual,10,902883,11.4074,7914911
+v3_referencia,5.0,Dual,15,1718503,21.7122,7914911
+v3_referencia,5.0,Cable,5,27122,0.3427,7914911
+v3_referencia,5.0,Cable,10,100019,1.2637,7914911
+v3_referencia,5.0,Cable,15,193131,2.4401,7914911
+v3_referencia,5.0,Sistema integrado,5,7350765,92.8724,7914911
+v3_referencia,5.0,Sistema integrado,10,7868399,99.4124,7914911
+v3_referencia,5.0,Sistema integrado,15,7901229,99.8271,7914911
+v4_red_conectores_centroides_plano,5.0,Troncal,5,312672,3.9504,7914911
+v4_red_conectores_centroides_plano,5.0,Troncal,10,1430993,18.0797,7914911
+v4_red_conectores_centroides_plano,5.0,Troncal,15,2590442,32.7286,7914911
+v4_red_conectores_centroides_plano,5.0,Zonal,5,7049612,89.0675,7914911
+v4_red_conectores_centroides_plano,5.0,Zonal,10,7563540,95.5606,7914911
+v4_red_conectores_centroides_plano,5.0,Zonal,15,7592019,95.9205,7914911
+v4_red_conectores_centroides_plano,5.0,Alimentadores,5,2079011,26.267,7914911
+v4_red_conectores_centroides_plano,5.0,Alimentadores,10,3067645,38.7578,7914911
+v4_red_conectores_centroides_plano,5.0,Alimentadores,15,3651046,46.1287,7914911
+v4_red_conectores_centroides_plano,5.0,Dual,5,232785,2.9411,7914911
+v4_red_conectores_centroides_plano,5.0,Dual,10,846638,10.6967,7914911
+v4_red_conectores_centroides_plano,5.0,Dual,15,1624776,20.528,7914911
+v4_red_conectores_centroides_plano,5.0,Cable,5,25084,0.3169,7914911
+v4_red_conectores_centroides_plano,5.0,Cable,10,87698,1.108,7914911
+v4_red_conectores_centroides_plano,5.0,Cable,15,165873,2.0957,7914911
+v4_red_conectores_centroides_plano,5.0,Sistema integrado,5,7084995,89.5145,7914911
+v4_red_conectores_centroides_plano,5.0,Sistema integrado,10,7566736,95.601,7914911
+v4_red_conectores_centroides_plano,5.0,Sistema integrado,15,7592931,95.932,7914911
+v4_red_accesos_plano,5.0,Troncal,5,349254,4.4126,7914911
+v4_red_accesos_plano,5.0,Troncal,10,1502426,18.9822,7914911
+v4_red_accesos_plano,5.0,Troncal,15,2647749,33.4527,7914911
+v4_red_accesos_plano,5.0,Zonal,5,7049612,89.0675,7914911
+v4_red_accesos_plano,5.0,Zonal,10,7563540,95.5606,7914911
+v4_red_accesos_plano,5.0,Zonal,15,7592019,95.9205,7914911
+v4_red_accesos_plano,5.0,Alimentadores,5,2081860,26.303,7914911
+v4_red_accesos_plano,5.0,Alimentadores,10,3072111,38.8142,7914911
+v4_red_accesos_plano,5.0,Alimentadores,15,3653401,46.1585,7914911
+v4_red_accesos_plano,5.0,Dual,5,241793,3.0549,7914911
+v4_red_accesos_plano,5.0,Dual,10,860427,10.871,7914911
+v4_red_accesos_plano,5.0,Dual,15,1642154,20.7476,7914911
+v4_red_accesos_plano,5.0,Cable,5,29177,0.3686,7914911
+v4_red_accesos_plano,5.0,Cable,10,94906,1.1991,7914911
+v4_red_accesos_plano,5.0,Cable,15,173233,2.1887,7914911
+v4_red_accesos_plano,5.0,Sistema integrado,5,7087567,89.547,7914911
+v4_red_accesos_plano,5.0,Sistema integrado,10,7566736,95.601,7914911
+v4_red_accesos_plano,5.0,Sistema integrado,15,7592931,95.932,7914911
+v4_final_pendiente_escaleras,5.0,Troncal,5,337913,4.2693,7914911
+v4_final_pendiente_escaleras,5.0,Troncal,10,1475179,18.638,7914911
+v4_final_pendiente_escaleras,5.0,Troncal,15,2613108,33.015,7914911
+v4_final_pendiente_escaleras,5.0,Zonal,5,6947318,87.7751,7914911
+v4_final_pendiente_escaleras,5.0,Zonal,10,7544321,95.3178,7914911
+v4_final_pendiente_escaleras,5.0,Zonal,15,7590291,95.8986,7914911
+v4_final_pendiente_escaleras,5.0,Alimentadores,5,1986733,25.1011,7914911
+v4_final_pendiente_escaleras,5.0,Alimentadores,10,3015502,38.099,7914911
+v4_final_pendiente_escaleras,5.0,Alimentadores,15,3583294,45.2727,7914911
+v4_final_pendiente_escaleras,5.0,Dual,5,232525,2.9378,7914911
+v4_final_pendiente_escaleras,5.0,Dual,10,837489,10.5812,7914911
+v4_final_pendiente_escaleras,5.0,Dual,15,1606286,20.2944,7914911
+v4_final_pendiente_escaleras,5.0,Cable,5,15583,0.1969,7914911
+v4_final_pendiente_escaleras,5.0,Cable,10,55656,0.7032,7914911
+v4_final_pendiente_escaleras,5.0,Cable,15,109278,1.3807,7914911
+v4_final_pendiente_escaleras,5.0,Sistema integrado,5,6988524,88.2957,7914911
+v4_final_pendiente_escaleras,5.0,Sistema integrado,10,7548437,95.3698,7914911
+v4_final_pendiente_escaleras,5.0,Sistema integrado,15,7591246,95.9107,7914911
+v4_sensibilidad_velocidad,3.5,Troncal,5,119341,1.5078,7914911
+v4_sensibilidad_velocidad,3.5,Troncal,10,758913,9.5884,7914911
+v4_sensibilidad_velocidad,3.5,Troncal,15,1586614,20.0459,7914911
+v4_sensibilidad_velocidad,3.5,Zonal,5,5838019,73.7598,7914911
+v4_sensibilidad_velocidad,3.5,Zonal,10,7382489,93.2732,7914911
+v4_sensibilidad_velocidad,3.5,Zonal,15,7552837,95.4254,7914911
+v4_sensibilidad_velocidad,3.5,Alimentadores,5,1383810,17.4836,7914911
+v4_sensibilidad_velocidad,3.5,Alimentadores,10,2510044,31.7129,7914911
+v4_sensibilidad_velocidad,3.5,Alimentadores,15,3078967,38.9008,7914911
+v4_sensibilidad_velocidad,3.5,Dual,5,105076,1.3276,7914911
+v4_sensibilidad_velocidad,3.5,Dual,10,448662,5.6686,7914911
+v4_sensibilidad_velocidad,3.5,Dual,15,905496,11.4404,7914911
+v4_sensibilidad_velocidad,3.5,Cable,5,7325,0.0925,7914911
+v4_sensibilidad_velocidad,3.5,Cable,10,30022,0.3793,7914911
+v4_sensibilidad_velocidad,3.5,Cable,15,58395,0.7378,7914911
+v4_sensibilidad_velocidad,3.5,Sistema integrado,5,5918573,74.7775,7914911
+v4_sensibilidad_velocidad,3.5,Sistema integrado,10,7398126,93.4707,7914911
+v4_sensibilidad_velocidad,3.5,Sistema integrado,15,7555505,95.4591,7914911
+v4_sensibilidad_velocidad,4.0,Troncal,5,176251,2.2268,7914911
+v4_sensibilidad_velocidad,4.0,Troncal,10,1009670,12.7566,7914911
+v4_sensibilidad_velocidad,4.0,Troncal,15,1944466,24.5671,7914911
+v4_sensibilidad_velocidad,4.0,Zonal,5,6342230,80.1301,7914911
+v4_sensibilidad_velocidad,4.0,Zonal,10,7460251,94.2556,7914911
+v4_sensibilidad_velocidad,4.0,Zonal,15,7574505,95.6992,7914911
+v4_sensibilidad_velocidad,4.0,Alimentadores,5,1615517,20.4111,7914911
+v4_sensibilidad_velocidad,4.0,Alimentadores,10,2695152,34.0516,7914911
+v4_sensibilidad_velocidad,4.0,Alimentadores,15,3269772,41.3115,7914911
+v4_sensibilidad_velocidad,4.0,Dual,5,144180,1.8216,7914911
+v4_sensibilidad_velocidad,4.0,Dual,10,573338,7.2438,7914911
+v4_sensibilidad_velocidad,4.0,Dual,15,1132349,14.3065,7914911
+v4_sensibilidad_velocidad,4.0,Cable,5,9424,0.1191,7914911
+v4_sensibilidad_velocidad,4.0,Cable,10,37841,0.4781,7914911
+v4_sensibilidad_velocidad,4.0,Cable,15,75169,0.9497,7914911
+v4_sensibilidad_velocidad,4.0,Sistema integrado,5,6412653,81.0199,7914911
+v4_sensibilidad_velocidad,4.0,Sistema integrado,10,7468797,94.3636,7914911
+v4_sensibilidad_velocidad,4.0,Sistema integrado,15,7576113,95.7195,7914911
+v4_sensibilidad_velocidad,5.0,Troncal,5,337913,4.2693,7914911
+v4_sensibilidad_velocidad,5.0,Troncal,10,1475179,18.638,7914911
+v4_sensibilidad_velocidad,5.0,Troncal,15,2613108,33.015,7914911
+v4_sensibilidad_velocidad,5.0,Zonal,5,6947318,87.7751,7914911
+v4_sensibilidad_velocidad,5.0,Zonal,10,7544321,95.3178,7914911
+v4_sensibilidad_velocidad,5.0,Zonal,15,7590291,95.8986,7914911
+v4_sensibilidad_velocidad,5.0,Alimentadores,5,1986733,25.1011,7914911
+v4_sensibilidad_velocidad,5.0,Alimentadores,10,3015502,38.099,7914911
+v4_sensibilidad_velocidad,5.0,Alimentadores,15,3583294,45.2727,7914911
+v4_sensibilidad_velocidad,5.0,Dual,5,232525,2.9378,7914911
+v4_sensibilidad_velocidad,5.0,Dual,10,837489,10.5812,7914911
+v4_sensibilidad_velocidad,5.0,Dual,15,1606286,20.2944,7914911
+v4_sensibilidad_velocidad,5.0,Cable,5,15583,0.1969,7914911
+v4_sensibilidad_velocidad,5.0,Cable,10,55656,0.7032,7914911
+v4_sensibilidad_velocidad,5.0,Cable,15,109278,1.3807,7914911
+v4_sensibilidad_velocidad,5.0,Sistema integrado,5,6988524,88.2957,7914911
+v4_sensibilidad_velocidad,5.0,Sistema integrado,10,7548437,95.3698,7914911
+v4_sensibilidad_velocidad,5.0,Sistema integrado,15,7591246,95.9107,7914911
+v4_sensibilidad_velocidad,6.0,Troncal,5,533786,6.7441,7914911
+v4_sensibilidad_velocidad,6.0,Troncal,10,1944466,24.5671,7914911
+v4_sensibilidad_velocidad,6.0,Troncal,15,3289007,41.5546,7914911
+v4_sensibilidad_velocidad,6.0,Zonal,5,7237324,91.4391,7914911
+v4_sensibilidad_velocidad,6.0,Zonal,10,7574505,95.6992,7914911
+v4_sensibilidad_velocidad,6.0,Zonal,15,7594531,95.9522,7914911
+v4_sensibilidad_velocidad,6.0,Alimentadores,5,2281400,28.8241,7914911
+v4_sensibilidad_velocidad,6.0,Alimentadores,10,3269772,41.3115,7914911
+v4_sensibilidad_velocidad,6.0,Alimentadores,15,3860848,48.7794,7914911
+v4_sensibilidad_velocidad,6.0,Dual,5,334040,4.2204,7914911
+v4_sensibilidad_velocidad,6.0,Dual,10,1132349,14.3065,7914911
+v4_sensibilidad_velocidad,6.0,Dual,15,2091549,26.4254,7914911
+v4_sensibilidad_velocidad,6.0,Cable,5,21928,0.277,7914911
+v4_sensibilidad_velocidad,6.0,Cable,10,75169,0.9497,7914911
+v4_sensibilidad_velocidad,6.0,Cable,15,159977,2.0212,7914911
+v4_sensibilidad_velocidad,6.0,Sistema integrado,5,7261343,91.7426,7914911
+v4_sensibilidad_velocidad,6.0,Sistema integrado,10,7576113,95.7195,7914911
+v4_sensibilidad_velocidad,6.0,Sistema integrado,15,7594840,95.9561,7914911
+v4_sensibilidad_origen_250m,5.0,Troncal,5,337940,4.2697,7914911
+v4_sensibilidad_origen_250m,5.0,Troncal,10,1476854,18.6591,7914911
+v4_sensibilidad_origen_250m,5.0,Troncal,15,2615877,33.05,7914911
+v4_sensibilidad_origen_250m,5.0,Zonal,5,6962731,87.9698,7914911
+v4_sensibilidad_origen_250m,5.0,Zonal,10,7569916,95.6412,7914911
+v4_sensibilidad_origen_250m,5.0,Zonal,15,7620147,96.2758,7914911
+v4_sensibilidad_origen_250m,5.0,Alimentadores,5,1988034,25.1176,7914911
+v4_sensibilidad_origen_250m,5.0,Alimentadores,10,3019797,38.1533,7914911
+v4_sensibilidad_origen_250m,5.0,Alimentadores,15,3590060,45.3582,7914911
+v4_sensibilidad_origen_250m,5.0,Dual,5,233279,2.9473,7914911
+v4_sensibilidad_origen_250m,5.0,Dual,10,840419,10.6182,7914911
+v4_sensibilidad_origen_250m,5.0,Dual,15,1611177,20.3562,7914911
+v4_sensibilidad_origen_250m,5.0,Cable,5,15583,0.1969,7914911
+v4_sensibilidad_origen_250m,5.0,Cable,10,55777,0.7047,7914911
+v4_sensibilidad_origen_250m,5.0,Cable,15,109400,1.3822,7914911
+v4_sensibilidad_origen_250m,5.0,Sistema integrado,5,7004049,88.4918,7914911
+v4_sensibilidad_origen_250m,5.0,Sistema integrado,10,7574352,95.6972,7914911
+v4_sensibilidad_origen_250m,5.0,Sistema integrado,15,7621172,96.2888,7914911

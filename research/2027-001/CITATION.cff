@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite esta investigación indicando versión, fuente y fecha de corte.
+title: 'Bogotá a pie: más cobertura, no necesariamente más acceso'
+authors:
+- given-names: Gonzalo
+  family-names: Guerra Penagos
+version: 1.0.0
+date-released: '2026-12-20'
+url: https://goguerra.github.io/urban-transport-chronicles/research/2027-001/index.html
