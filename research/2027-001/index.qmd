@@ -8,7 +8,7 @@ date: "2026-12-20"
 bibliography: references.bib
 ---
 
-*UTC-2027-001 · v1.0.0 · corte del modelo: 18 de diciembre de 2026.*
+*UTC-2027-001 · v1.1.0 · corte del modelo: 18 de diciembre de 2026.*
 
 ::: {.callout-note title="Alcance temporal"}
 El modelo utiliza la oferta del 17 de diciembre de 2026. El 19 de diciembre [entraron en servicio cuatro estaciones de la Avenida 68](https://bogota.gov.co/mi-ciudad/movilidad/2026-12/rutas-transmilenio-que-operan-por-carrera-68-en-bogota-diciembre-2026), después del corte. Se conserva la fotografía histórica para garantizar la comparabilidad de los escenarios: no representa la oferta disponible el día de publicación.
@@ -61,7 +61,48 @@ Para examinar quiénes podrían permanecer lejos de la red estructurante, se ado
 
 En el escenario de 2035, el 42,1% de la población modelada permanecería en la brecha estructurante con enlace válido, frente al 62,7% en 2026. El número se reduciría en 1,68 millones. La expansión de la red, con población oficial 2026 constante, reduciría la brecha en 1,77 millones; la reponderación demográfica posterior añade aproximadamente 95.000 personas a la brecha. Esta es una descomposición aritmética del escenario, no una inferencia causal.
 
-La distribución de la brecha también cambiaría: los contextos residenciales de estratos 1 y 2 representarían el 66,4% de la brecha en 2035, frente al 57,6% en 2026. Aunque la tasa de cobertura estructurante de ambos grupos mejora, su participación en la brecha aumenta. La estratificación por manzana aproxima el contexto residencial; no identifica el ingreso ni el estrato individual de cada habitante.
+Al utilizar las proyecciones de cada año, la cobertura de la red estructurante pasa del 34,2% al 54,6%; la del sistema integrado, del 95,9% al 95,7%. Esta última reducción no representa una retirada de rutas: cambia la distribución relativa de la población entre UPZ. Con los pesos de 2026 fijos, la cobertura no disminuye.
+
+### ¿Dónde persisten las brechas?
+
+Seis localidades concentrarían el 78,7% de la brecha estructurante en 2035. Bosa sería la localidad con mayor número de residentes en brecha, seguida de Suba, Engativá, Ciudad Bolívar, Kennedy y Usme. La magnitud de la brecha y la tasa de cobertura de cada localidad son medidas distintas: una localidad muy poblada puede tener más residentes fuera de cobertura incluso si una mayor proporción tiene acceso.
+
+![Comparación de cobertura estructurante y residentes en brecha en las 19 localidades modeladas](figures/04_localidades.png)
+
+| Localidad | Cobertura 2026 | Cobertura 2035 | En brecha 2026 | En brecha 2035 |
+|:--|--:|--:|--:|--:|
+| Bosa | 28,2% | 32,6% | 529 mil | 510 mil |
+| Suba | 27,9% | 58,2% | 852 mil | 458 mil |
+| Engativá | 31,0% | 42,1% | 547 mil | 437 mil |
+| Ciudad Bolívar | 27,9% | 39,0% | 479 mil | 426 mil |
+| Kennedy | 30,4% | 58,3% | 716 mil | 404 mil |
+| Usme | 13,5% | 14,2% | 331 mil | 341 mil |
+
+*Las seis localidades con mayor brecha en 2035; cobertura sobre toda la población proyectada de la localidad. Residentes en brecha con enlace válido, redondeados al millar.*
+
+Fontibón y Usaquén tendrían incrementos de 63,7 y 49,0 puntos porcentuales, respectivamente, en su tasa de cobertura estructurante. En Suba, la población en brecha disminuiría en cerca de 394 mil personas. Por el contrario, en Usme la brecha aumentaría en unas 10 mil personas, pese a una pequeña mejora de su porcentaje de cobertura: la población proyectada crece, y la infraestructura modelada no agrega cobertura con los pesos demográficos de 2026.
+
+**¿Por qué algunas tasas disminuyen si se añaden estaciones?** El contrafactual mantiene los pesos de 2026 y únicamente cambia la infraestructura. En Tunjuelito, la tasa se mantiene en 56,93% con población fija y baja a 56,35% al emplear la de 2035. En Rafael Uribe Uribe, pasa de 58,46% a 58,50% solo por la expansión y luego a 58,13% con la reponderación demográfica. Esta caída aparente no implica pérdida de cobertura física. La Candelaria queda prácticamente igual. Los resultados por las 19 localidades y el contrafactual se pueden descargar en el catálogo.
+
+### Estratos 1 y 2: mejora la cobertura, pero aumenta su peso en la brecha
+
+El estrato 1 pasaría de una cobertura estructurante del 16,0% al 26,2%; el estrato 2, del 23,4% al 44,2%. El estrato 3 alcanzaría el 70,7% y el 4, el 71,9%. Los estratos 5 y 6 también mejoran, aunque presentan patrones de cobertura diferenciados.
+
+![Tasa de cobertura, participación y número de habitantes en brecha por estrato residencial estimado, 2026 y 2035](figures/05_estratos.png)
+
+Los contextos residenciales de estratos 1 y 2 representarían el 66,4% de la brecha en 2035, frente al 57,6% en 2026. En términos absolutos, pasarían de 2,85 a 2,17 millones de residentes en brecha. Aunque la situación de ambos grupos mejora, las reducciones en otros grupos son proporcionalmente mayores.
+
+Aquí conviene distinguir dos denominadores: la **tasa de cobertura** es la proporción de habitantes de cada grupo incluida en el área de cobertura estructurante; la **participación en la brecha** es la proporción de todos los habitantes en brecha que pertenece a ese grupo. La primera incluye los enlaces no comprobados en el denominador, mientras que la segunda los excluye de la brecha. La estratificación por manzana aproxima el contexto residencial; no identifica el ingreso ni el estrato individual de cada habitante. Las celdas sin clasificación suficiente se presentan aparte.
+
+### Sexo y edad: una brecha que cambia de composición
+
+Las tasas de cobertura estructurante de mujeres y hombres subirían de aproximadamente 34% a 55%. Las mujeres representarían el 52,1% de la brecha en ambos horizontes, aunque su número absoluto en brecha caería de 2,58 a 1,71 millones. Este cálculo residencial no permite concluir que los tiempos de viaje, la percepción de seguridad o los patrones de desplazamiento sean iguales entre sexos.
+
+![Comparación por sexo y edad de tasa de cobertura estructurante, participación en la brecha y habitantes en brecha](figures/06_sexo_edad.png)
+
+En los menores de 18 años, la tasa de cobertura aumentaría del 31,7% al 51,8% y la población en brecha disminuiría de 1,07 millones a 643 mil. Entre las personas de 60 años o más, la cobertura subiría del 37,9% al 58,4%. Sin embargo, su participación en la brecha aumentaría del 15,5% al 18,6%, pese a que habría aproximadamente 160 mil personas mayores menos en brecha. Este resultado refleja también el cambio en la composición demográfica de la ciudad.
+
+Las ganancias de cobertura son extensas, pero no homogéneas: en 2035 la oportunidad de reducir los rezagos territoriales y atender el envejecimiento demográfico sigue siendo considerable. Para definir prioridades de intervención será necesario incorporar calidad del servicio, accesibilidad universal y accesibilidad a oportunidades, además de la proximidad a una estación.
 
 ## Proximidad y accesibilidad
 
@@ -73,7 +114,7 @@ Una ciudad puede mejorar su cobertura sin reducir en la misma proporción los ti
 - **Oferta:** GTFS del 29 de septiembre de 2026, día hábil de referencia jueves 17 de diciembre de 2026. Red de OpenStreetMap del 17 de diciembre, MDT IDECA 2025 y Copernicus DEM de respaldo. El umbral de 15 minutos se modela como 1.250 m equivalentes a 5 km/h en plano, ajustando pendientes, escaleras y barreras.
 - **Cobertura:** distancia de costo mínimo por red hasta al menos un acceso o parada modelada; el origen se enlaza hasta 100 m y las paradas ordinarias hasta 75 m, con controles de barreras. No representa una isócrona de desplazamiento en transporte público. Una celda no enlazada no demuestra ausencia de servicio.
 - **Escenarios:** infraestructura hipotética acumulada, red no estructurante constante. 107 estaciones futuras registradas, 102 enlazadas; 11 pasos hipotéticos en cerramientos. Algunas coordenadas son aproximaciones y los accesos no se validaron en campo. No se retiran servicios.
-- **Demografía:** V4–V5 ajustan la suma de las UPZ de 2026 a 7.914.911 mediante control de cabecera DANE; V7–V8 emplean las proyecciones oficiales por UPZ de cada año. El perfil usa proporciones de sexo y edad por UPZ y estratificación por manzana; no son datos individuales. No se proyecta redistribución intrazonal.
+- **Demografía:** V4–V5 ajustan la suma de las UPZ de 2026 a 7.914.911 mediante control de cabecera DANE; V7–V8 emplean las proyecciones oficiales por UPZ de cada año. El perfil usa proporciones de sexo y edad por UPZ (la franja de 15–19 años se divide con la proporción por edad simple y sexo de cada localidad) y estratificación por manzana; no son datos individuales. No se proyecta redistribución intrazonal.
 - **Incertidumbre:** 96 estaciones del escenario actual conservan un centroide como proxy; la velocidad base y los enlaces son supuestos, y no existe validación de tiempos, accesos físicos o disponibilidad universal en campo.
 - **Fuentes principales:** GTFS TransMilenio [@gtfs]; OpenStreetMap [@osm]; población SDP–DANE [@sdp]; GHSL [@ghsl]; estratificación [@estrato]; MDT distrital [@mdt] y Copernicus DEM [@copdem]. Los enlaces oficiales de infraestructura, las fuentes precisas, las fechas de consulta y las reservas de reutilización se documentan en [SOURCES.md](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/SOURCES.md).
 

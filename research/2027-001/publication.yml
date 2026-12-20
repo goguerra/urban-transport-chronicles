@@ -1,5 +1,5 @@
 schema_version: 1
-version: 1.0.0
+version: 1.1.0
 publication_class: descriptive_with_reservations
 reservations:
 - Escenarios de infraestructura hipotéticos; accesos aproximados y sin validación
@@ -30,17 +30,18 @@ checks:
   reproduction:
     status: pass
     evidence: QAQC.md
-    note: V4/V5/V7 repetidos desde archivos originales y paquete público desde matrices;
-      resultados comparados.
+    note: V4/V5/V7 repetidos desde archivos archivados, perfiles y localidades contrastados
+      en paquete público; JSON conserva valores publicados y agrega desagregaciones.
   visuals:
     status: pass
     evidence: QAQC.md
-    note: Figuras revisadas visualmente; corte, población, unidades y límites documentados.
+    note: Seis figuras revisadas; comparación por localidad, estrato, sexo y edad,
+      denominadores y fuentes explícitos.
   editorial:
     status: pass
     evidence: CHANGELOG.md
-    note: Autorización de avance del autor; publicación descriptiva con reservas,
-      no evaluación académica independiente.
+    note: Ampliación editorial solicitada por el autor para incorporar los resultados
+      de la tercera entrega de LinkedIn.
 artifacts:
 - path: data/brechas_UPZ_v7.csv
   role: data
@@ -104,7 +105,7 @@ artifacts:
   sha256: 53a25efb201b61b9fa985d632152ab3736a69e4394229d56fb792ee5df1d5000
 - path: results/resultados.json
   role: results
-  sha256: 896b346e3292491313a542c9bb24d875222cb2dde2c123cc082a34f40c983765
+  sha256: d101d1d5977985ef270d68cdf7c954934693c5aaa5f54a61ab6357da07940bb1
 - path: code/Inter_400Regular.ttf
   role: style
   sha256: a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50
@@ -116,10 +117,31 @@ artifacts:
   sha256: 5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57
 - path: code/reproduce.py
   role: code
-  sha256: 212ff73fb02af8fc06159881297c04507bb71471f64d7bee4f3793d7ab99b04c
+  sha256: 59240a37d3fb3c9f2b3283dea2638bae8b0158a55b23445514887007c51a6c67
 - path: code/requirements.txt
   role: dependencies
   sha256: 4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a
+- path: data/comparacion_localidades.csv
+  role: data
+  sha256: a515c255f22af96ffc79a45b310c8193fca67c3ece8d2beed6d7d5950f35fea0
+- path: figures/04_localidades.png
+  role: figure
+  sha256: bf551fe13c51e32042fc74eb5eb60ea136c9f90e206f90c7ff0e9d86e1d60fba
+- path: figures/04_localidades.svg
+  role: figure
+  sha256: 51eeb7d3044fd191f9f5d590ef8d9aaafc115ed01b4f9225cddcf92733311c43
+- path: figures/05_estratos.png
+  role: figure
+  sha256: 0e158e2687583d4df1ffc3e509a243da790c3272fb1e1f8b39f18a0070398d41
+- path: figures/05_estratos.svg
+  role: figure
+  sha256: 94c989d8aec38e7ab1935bbf9acefc598aa8fad83ec46bc165c78e45d209f6a9
+- path: figures/06_sexo_edad.png
+  role: figure
+  sha256: 9284416eec647e7827f3f9223dc2a759f237a62f113be7d7759cb1e84e544f79
+- path: figures/06_sexo_edad.svg
+  role: figure
+  sha256: 1bd0a344daa7cbd309d4ca80c6eb2a37971e671e5e818a6236405df5288c8d4a
 reproduction:
   runner: python
   script: code/reproduce.py
@@ -129,3 +151,6 @@ reproduction:
   - figures/01_cobertura_2026.png
   - figures/02_evolucion_2026_2035.png
   - figures/03_brechas.png
+  - figures/04_localidades.png
+  - figures/05_estratos.png
+  - figures/06_sexo_edad.png

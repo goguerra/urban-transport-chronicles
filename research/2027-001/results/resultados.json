@@ -247,5 +247,497 @@
       "pct_integrada": 95.6684
     }
   ],
-  "brecha_2035_poblacion_2026": 3179047.9558
+  "brecha_2035_poblacion_2026": 3179047.9558,
+  "perfiles": [
+    {
+      "anio": 2026,
+      "variable": "sexo",
+      "grupo": "Mujeres",
+      "poblacion_grupo": 4118447.0,
+      "cubierta_estructurante": 1410818.5795,
+      "poblacion_brecha": 2580383.3798,
+      "cobertura_pct": 34.256082,
+      "participacion_brecha_pct": 52.088569
+    },
+    {
+      "anio": 2026,
+      "variable": "sexo",
+      "grupo": "Hombres",
+      "poblacion_grupo": 3784238.0,
+      "cubierta_estructurante": 1294447.1625,
+      "poblacion_brecha": 2373454.7306,
+      "cobertura_pct": 34.206283,
+      "participacion_brecha_pct": 47.911431
+    },
+    {
+      "anio": 2026,
+      "variable": "edad",
+      "grupo": "0–17",
+      "poblacion_grupo": 1639678.0,
+      "cubierta_estructurante": 519243.2833,
+      "poblacion_brecha": 1069710.0733,
+      "cobertura_pct": 31.667393,
+      "participacion_brecha_pct": 21.593561
+    },
+    {
+      "anio": 2026,
+      "variable": "edad",
+      "grupo": "18–29",
+      "poblacion_grupo": 1487309.0,
+      "cubierta_estructurante": 493523.9986,
+      "poblacion_brecha": 948302.7191,
+      "cobertura_pct": 33.182345,
+      "participacion_brecha_pct": 19.142788
+    },
+    {
+      "anio": 2026,
+      "variable": "edad",
+      "grupo": "30–59",
+      "poblacion_grupo": 3475040.0,
+      "cubierta_estructurante": 1199067.1728,
+      "poblacion_brecha": 2166660.4427,
+      "cobertura_pct": 34.505133,
+      "participacion_brecha_pct": 43.737005
+    },
+    {
+      "anio": 2026,
+      "variable": "edad",
+      "grupo": "60+",
+      "poblacion_grupo": 1300658.0,
+      "cubierta_estructurante": 493431.2872,
+      "poblacion_brecha": 769164.8753,
+      "cobertura_pct": 37.937051,
+      "participacion_brecha_pct": 15.526645
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "1",
+      "poblacion_grupo": 771992.483,
+      "cubierta_estructurante": 123141.282,
+      "poblacion_brecha": 643136.825,
+      "cobertura_pct": 15.951099,
+      "participacion_brecha_pct": 12.982597
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "2",
+      "poblacion_grupo": 2990955.5379,
+      "cubierta_estructurante": 699892.5538,
+      "poblacion_brecha": 2208787.5044,
+      "cobertura_pct": 23.400299,
+      "participacion_brecha_pct": 44.587398
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "3",
+      "poblacion_grupo": 2548049.5916,
+      "cubierta_estructurante": 1179411.1769,
+      "poblacion_brecha": 1317719.5925,
+      "cobertura_pct": 46.286822,
+      "participacion_brecha_pct": 26.599973
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "4",
+      "poblacion_grupo": 720256.4538,
+      "cubierta_estructurante": 371783.0667,
+      "poblacion_brecha": 321323.0307,
+      "cobertura_pct": 51.618151,
+      "participacion_brecha_pct": 6.486345
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "5",
+      "poblacion_grupo": 267280.5952,
+      "cubierta_estructurante": 141487.8824,
+      "poblacion_brecha": 116137.4638,
+      "cobertura_pct": 52.936085,
+      "participacion_brecha_pct": 2.344394
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "6",
+      "poblacion_grupo": 172658.4342,
+      "cubierta_estructurante": 47739.7773,
+      "poblacion_brecha": 114424.8499,
+      "cobertura_pct": 27.649838,
+      "participacion_brecha_pct": 2.309822
+    },
+    {
+      "anio": 2026,
+      "variable": "estrato",
+      "grupo": "Sin clasificar",
+      "poblacion_grupo": 431491.9041,
+      "cubierta_estructurante": 141810.0028,
+      "poblacion_brecha": 232308.8441,
+      "cobertura_pct": 32.865044,
+      "participacion_brecha_pct": 4.689472
+    },
+    {
+      "anio": 2035,
+      "variable": "sexo",
+      "grupo": "Mujeres",
+      "poblacion_grupo": 4050542.0,
+      "cubierta_estructurante": 2210740.5999,
+      "poblacion_brecha": 1706372.2396,
+      "cobertura_pct": 54.578884,
+      "participacion_brecha_pct": 52.121046
+    },
+    {
+      "anio": 2035,
+      "variable": "sexo",
+      "grupo": "Hombres",
+      "poblacion_grupo": 3717933.0,
+      "cubierta_estructurante": 2028305.7538,
+      "poblacion_brecha": 1567491.9004,
+      "cobertura_pct": 54.554661,
+      "participacion_brecha_pct": 47.878954
+    },
+    {
+      "anio": 2035,
+      "variable": "edad",
+      "grupo": "0–17",
+      "poblacion_grupo": 1434453.0,
+      "cubierta_estructurante": 743267.4708,
+      "poblacion_brecha": 643473.3,
+      "cobertura_pct": 51.815394,
+      "participacion_brecha_pct": 19.654857
+    },
+    {
+      "anio": 2035,
+      "variable": "edad",
+      "grupo": "18–29",
+      "poblacion_grupo": 1176847.0,
+      "cubierta_estructurante": 624006.7107,
+      "poblacion_brecha": 513825.4243,
+      "cobertura_pct": 53.023606,
+      "participacion_brecha_pct": 15.694769
+    },
+    {
+      "anio": 2035,
+      "variable": "edad",
+      "grupo": "30–59",
+      "poblacion_grupo": 3574307.0,
+      "cubierta_estructurante": 1946928.7985,
+      "poblacion_brecha": 1507245.4598,
+      "cobertura_pct": 54.470106,
+      "participacion_brecha_pct": 46.03873
+    },
+    {
+      "anio": 2035,
+      "variable": "edad",
+      "grupo": "60+",
+      "poblacion_grupo": 1582868.0,
+      "cubierta_estructurante": 924843.3738,
+      "poblacion_brecha": 609319.9558,
+      "cobertura_pct": 58.428332,
+      "participacion_brecha_pct": 18.611645
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "1",
+      "poblacion_grupo": 810033.1282,
+      "cubierta_estructurante": 212071.8713,
+      "poblacion_brecha": 591760.7738,
+      "cobertura_pct": 26.180642,
+      "participacion_brecha_pct": 18.0753
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "2",
+      "poblacion_grupo": 3003261.3714,
+      "cubierta_estructurante": 1327052.4623,
+      "poblacion_brecha": 1581932.8011,
+      "cobertura_pct": 44.187045,
+      "participacion_brecha_pct": 48.32005
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "3",
+      "poblacion_grupo": 2421711.3389,
+      "cubierta_estructurante": 1712814.2563,
+      "poblacion_brecha": 660207.4239,
+      "cobertura_pct": 70.727433,
+      "participacion_brecha_pct": 20.165999
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "4",
+      "poblacion_grupo": 687293.0897,
+      "cubierta_estructurante": 494220.9107,
+      "poblacion_brecha": 166363.2777,
+      "cobertura_pct": 71.908319,
+      "participacion_brecha_pct": 5.081557
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "5",
+      "poblacion_grupo": 237830.9895,
+      "cubierta_estructurante": 152883.7784,
+      "poblacion_brecha": 75995.6303,
+      "cobertura_pct": 64.282531,
+      "participacion_brecha_pct": 2.321282
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "6",
+      "poblacion_grupo": 159610.7173,
+      "cubierta_estructurante": 90507.9365,
+      "poblacion_brecha": 59050.9133,
+      "cobertura_pct": 56.705426,
+      "participacion_brecha_pct": 1.803707
+    },
+    {
+      "anio": 2035,
+      "variable": "estrato",
+      "grupo": "Sin clasificar",
+      "poblacion_grupo": 448734.3651,
+      "cubierta_estructurante": 249495.1382,
+      "poblacion_brecha": 138553.3199,
+      "cobertura_pct": 55.59974,
+      "participacion_brecha_pct": 4.232104
+    }
+  ],
+  "localidades": [
+    {
+      "localidad": "Antonio Nariño",
+      "poblacion_2026": 79402.0,
+      "cobertura_pct_2026": 89.938333,
+      "brecha_hab_2026": 7461.4249,
+      "poblacion_2035": 75852.0,
+      "cobertura_pct_2035": 98.871572,
+      "brecha_hab_2035": 361.6942,
+      "cobertura_pct_2035_poblacion_2026": 98.84896,
+      "cambio_infraestructura_pp": 8.910627,
+      "cambio_reponderacion_pp": 0.022612
+    },
+    {
+      "localidad": "Barrios Unidos",
+      "poblacion_2026": 139066.0,
+      "cobertura_pct_2026": 84.636678,
+      "brecha_hab_2026": 18624.3839,
+      "poblacion_2035": 132050.0,
+      "cobertura_pct_2035": 94.013832,
+      "brecha_hab_2035": 5342.819,
+      "cobertura_pct_2035_poblacion_2026": 94.07851,
+      "cambio_infraestructura_pp": 9.441832,
+      "cambio_reponderacion_pp": -0.064678
+    },
+    {
+      "localidad": "Bosa",
+      "poblacion_2026": 772502.0,
+      "cobertura_pct_2026": 28.155902,
+      "brecha_hab_2026": 528876.7064,
+      "poblacion_2035": 805331.0,
+      "cobertura_pct_2035": 32.607008,
+      "brecha_hab_2035": 510261.3773,
+      "cobertura_pct_2035_poblacion_2026": 38.67323,
+      "cambio_infraestructura_pp": 10.517328,
+      "cambio_reponderacion_pp": -6.066222
+    },
+    {
+      "localidad": "Chapinero",
+      "poblacion_2026": 161130.0,
+      "cobertura_pct_2026": 46.488969,
+      "brecha_hab_2026": 84000.4758,
+      "poblacion_2035": 145361.0,
+      "cobertura_pct_2035": 58.740315,
+      "brecha_hab_2035": 57978.8595,
+      "cobertura_pct_2035_poblacion_2026": 59.118146,
+      "cambio_infraestructura_pp": 12.629177,
+      "cambio_reponderacion_pp": -0.377831
+    },
+    {
+      "localidad": "Ciudad Bolivar",
+      "poblacion_2026": 673750.0,
+      "cobertura_pct_2026": 27.921785,
+      "brecha_hab_2026": 478586.6919,
+      "poblacion_2035": 711124.0,
+      "cobertura_pct_2035": 39.001967,
+      "brecha_hab_2035": 426179.0142,
+      "cobertura_pct_2035_poblacion_2026": 39.152087,
+      "cambio_infraestructura_pp": 11.230302,
+      "cambio_reponderacion_pp": -0.15012
+    },
+    {
+      "localidad": "Engativá",
+      "poblacion_2026": 824933.0,
+      "cobertura_pct_2026": 30.976894,
+      "brecha_hab_2026": 546883.762,
+      "poblacion_2035": 793247.0,
+      "cobertura_pct_2035": 42.115275,
+      "brecha_hab_2035": 437145.3095,
+      "cobertura_pct_2035_poblacion_2026": 43.912343,
+      "cambio_infraestructura_pp": 12.935449,
+      "cambio_reponderacion_pp": -1.797068
+    },
+    {
+      "localidad": "Fontibón",
+      "poblacion_2026": 390395.0,
+      "cobertura_pct_2026": 14.848677,
+      "brecha_hab_2026": 305547.5141,
+      "poblacion_2035": 373977.0,
+      "cobertura_pct_2035": 78.580422,
+      "brecha_hab_2035": 53199.1859,
+      "cobertura_pct_2035_poblacion_2026": 79.077549,
+      "cambio_infraestructura_pp": 64.228872,
+      "cambio_reponderacion_pp": -0.497127
+    },
+    {
+      "localidad": "Kennedy",
+      "poblacion_2026": 1080742.0,
+      "cobertura_pct_2026": 30.35567,
+      "brecha_hab_2026": 716324.4477,
+      "poblacion_2035": 1065671.0,
+      "cobertura_pct_2035": 58.266907,
+      "brecha_hab_2035": 403712.5363,
+      "cobertura_pct_2035_poblacion_2026": 61.837546,
+      "cambio_infraestructura_pp": 31.481876,
+      "cambio_reponderacion_pp": -3.570639
+    },
+    {
+      "localidad": "La Candelaria",
+      "poblacion_2026": 16667.0,
+      "cobertura_pct_2026": 85.561737,
+      "brecha_hab_2026": 2156.9169,
+      "poblacion_2035": 15597.0,
+      "cobertura_pct_2035": 85.561737,
+      "brecha_hab_2035": 2018.4456,
+      "cobertura_pct_2035_poblacion_2026": 85.561737,
+      "cambio_infraestructura_pp": -0.0,
+      "cambio_reponderacion_pp": 0.0
+    },
+    {
+      "localidad": "Los Mártires",
+      "poblacion_2026": 83567.0,
+      "cobertura_pct_2026": 99.298275,
+      "brecha_hab_2026": 240.0676,
+      "poblacion_2035": 78980.0,
+      "cobertura_pct_2035": 99.363469,
+      "brecha_hab_2035": 194.8441,
+      "cobertura_pct_2035_poblacion_2026": 99.350407,
+      "cambio_infraestructura_pp": 0.052132,
+      "cambio_reponderacion_pp": 0.013062
+    },
+    {
+      "localidad": "Puente Aranda",
+      "poblacion_2026": 250990.0,
+      "cobertura_pct_2026": 52.425817,
+      "brecha_hab_2026": 117511.0326,
+      "poblacion_2035": 242218.0,
+      "cobertura_pct_2035": 84.68964,
+      "brecha_hab_2035": 35085.704,
+      "cobertura_pct_2035_poblacion_2026": 84.526924,
+      "cambio_infraestructura_pp": 32.101107,
+      "cambio_reponderacion_pp": 0.162716
+    },
+    {
+      "localidad": "Rafael Uribe Uribe",
+      "poblacion_2026": 377622.0,
+      "cobertura_pct_2026": 58.463725,
+      "brecha_hab_2026": 149313.9092,
+      "poblacion_2035": 363185.0,
+      "cobertura_pct_2035": 58.125799,
+      "brecha_hab_2035": 144510.5938,
+      "cobertura_pct_2035_poblacion_2026": 58.501061,
+      "cambio_infraestructura_pp": 0.037336,
+      "cambio_reponderacion_pp": -0.375262
+    },
+    {
+      "localidad": "San Cristóbal",
+      "poblacion_2026": 400744.0,
+      "cobertura_pct_2026": 23.830853,
+      "brecha_hab_2026": 299672.3001,
+      "poblacion_2035": 393792.0,
+      "cobertura_pct_2035": 53.254013,
+      "brecha_hab_2035": 178566.2354,
+      "cobertura_pct_2035_poblacion_2026": 54.544362,
+      "cambio_infraestructura_pp": 30.713509,
+      "cambio_reponderacion_pp": -1.290349
+    },
+    {
+      "localidad": "Santa Fe",
+      "poblacion_2026": 112407.0,
+      "cobertura_pct_2026": 59.518435,
+      "brecha_hab_2026": 44160.642,
+      "poblacion_2035": 111653.0,
+      "cobertura_pct_2035": 61.700645,
+      "brecha_hab_2035": 41418.1104,
+      "cobertura_pct_2035_poblacion_2026": 59.518435,
+      "cambio_infraestructura_pp": 0.0,
+      "cambio_reponderacion_pp": 2.18221
+    },
+    {
+      "localidad": "Suba",
+      "poblacion_2026": 1240168.0,
+      "cobertura_pct_2026": 27.894972,
+      "brecha_hab_2026": 852034.0283,
+      "poblacion_2035": 1198841.0,
+      "cobertura_pct_2035": 58.193681,
+      "brecha_hab_2035": 457827.5724,
+      "cobertura_pct_2035_poblacion_2026": 59.562509,
+      "cambio_infraestructura_pp": 31.667537,
+      "cambio_reponderacion_pp": -1.368828
+    },
+    {
+      "localidad": "Teusaquillo",
+      "poblacion_2026": 156861.0,
+      "cobertura_pct_2026": 85.611668,
+      "brecha_hab_2026": 13864.0891,
+      "poblacion_2035": 145739.0,
+      "cobertura_pct_2035": 87.235619,
+      "brecha_hab_2035": 9994.2103,
+      "cobertura_pct_2035_poblacion_2026": 87.655345,
+      "cambio_infraestructura_pp": 2.043677,
+      "cambio_reponderacion_pp": -0.419726
+    },
+    {
+      "localidad": "Tunjuelito",
+      "poblacion_2026": 176721.0,
+      "cobertura_pct_2026": 56.925005,
+      "brecha_hab_2026": 58679.4294,
+      "poblacion_2035": 170928.0,
+      "cobertura_pct_2035": 56.350977,
+      "brecha_hab_2035": 57598.8692,
+      "cobertura_pct_2035_poblacion_2026": 56.925005,
+      "cambio_infraestructura_pp": -0.0,
+      "cambio_reponderacion_pp": -0.574028
+    },
+    {
+      "localidad": "Usaquén",
+      "poblacion_2026": 569708.0,
+      "cobertura_pct_2026": 25.928512,
+      "brecha_hab_2026": 399119.3106,
+      "poblacion_2035": 533152.0,
+      "cobertura_pct_2035": 74.946019,
+      "brecha_hab_2035": 111521.4487,
+      "cobertura_pct_2035_poblacion_2026": 75.05147,
+      "cambio_infraestructura_pp": 49.122958,
+      "cambio_reponderacion_pp": -0.105451
+    },
+    {
+      "localidad": "Usme",
+      "poblacion_2026": 395310.0,
+      "cobertura_pct_2026": 13.531552,
+      "brecha_hab_2026": 330780.9776,
+      "poblacion_2035": 411777.0,
+      "cobertura_pct_2035": 14.169292,
+      "brecha_hab_2035": 340947.3103,
+      "cobertura_pct_2035_poblacion_2026": 13.531552,
+      "cambio_infraestructura_pp": 0.0,
+      "cambio_reponderacion_pp": 0.63774
+    }
+  ]
 }

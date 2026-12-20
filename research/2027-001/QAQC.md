@@ -21,3 +21,9 @@ V4/V5: 7.914.911 residentes base, calibración explícita de 7.902.685 a la cabe
 - Calidad de datos: condicionada. No hay validación de campo, accesos físicos exactos, accesibilidad universal, tiempos puerta a puerta, calidad, frecuencia ni capacidad. Las fechas de 2028/2030/2035 son hipótesis.
 - Reproducción: el alcance público comienza en matrices de costos calculadas, no desde las fuentes primarias.
 - Decisión editorial: publicación descriptiva con reservas autorizada por el autor; no se afirma evaluación académica independiente.
+
+## Ampliación v1.1.0 · 20 de diciembre de 2026
+
+- Se contrastaron los 26 registros de perfiles con numeradores y denominadores de V8, los balances por sexo, edad y estrato y los totales oficiales por sexo reponderados por UPZ. La edad de 15–19 años se divide por proporción de edad simple por localidad según el modelo V7; no se repite esa división en el paquete público, pero se verifican resultados archivados completos.
+- Se calcularon las 19 localidades a partir de las clases y pesos exactos por celda; los residentes, cobertura y brecha reproducen las tablas V8 dentro del redondeo original (0,00011 habitantes). Se verifica que a población fija ninguna localidad pierde cobertura física. Se publica el contrafactual de pesos de 2026 y se distingue de la reponderación posterior.
+- Las figuras nuevas conservan los resultados de la tercera entrega con identidad UTC. Se separan porcentajes dentro del grupo, participación en brecha y población absoluta. El JSON añade grupos y localidad y conserva exactamente todos los valores de 1.0.0.

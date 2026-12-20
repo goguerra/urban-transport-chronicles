@@ -2,9 +2,9 @@
 
 ## Bogotá a pie: más cobertura, no necesariamente más acceso
 
-**UTC-2027-001 · v1.0.0** — 112 UPZ históricas de Bogotá D.C., Colombia, 2026–2035 (escenarios 2028, 2030 y 2035).
+**UTC-2027-001 · v1.1.0** — 112 UPZ históricas de Bogotá D.C., Colombia, 2026–2035 (escenarios 2028, 2030 y 2035).
 
-Matrices de impedancia, celdas modeladas y agregados por subsistema, horizonte, UPZ, localidad y grupo; proyecciones seleccionadas y código público de reproducción. Insumos primarios y geometrías de accesos separados.
+Matrices de impedancia, celdas modeladas y agregados por subsistema, horizonte, UPZ, localidad y grupo; proyecciones seleccionadas y código público de reproducción. Insumos primarios y geometrías de accesos separados. Comparación territorial con población fija y reponderada.
 
 - [Descargar brechas_UPZ_v7.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/brechas_UPZ_v7.csv)
 - [Descargar brechas_localidad_v8.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/brechas_localidad_v8.csv)
@@ -20,6 +20,7 @@ Matrices de impedancia, celdas modeladas y agregados por subsistema, horizonte, 
 - [Descargar qa_comparativo_v7.json](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/qa_comparativo_v7.json)
 - [Descargar resumen_brechas_v8.json](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/resumen_brechas_v8.json)
 - [Descargar sensibilidad_v4.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/sensibilidad_v4.csv)
+- [Descargar comparacion_localidades.csv](https://raw.githubusercontent.com/goguerra/urban-transport-chronicles/main/research/2027-001/data/comparacion_localidades.csv)
 - [Diccionario y fuentes](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2027-001/data)
 - [Código y auditoría](https://github.com/goguerra/urban-transport-chronicles/tree/main/research/2027-001)
 - [Condiciones de reutilización](https://github.com/goguerra/urban-transport-chronicles/blob/main/research/2027-001/REUSE.md)
